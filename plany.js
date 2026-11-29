@@ -516,15 +516,6 @@ const planyZnajomych = [
                 kategoria: "wykład",
                 tydzien: "wszystkie"
             },
-            {
-                dzien: 3,
-                start: "17:00",
-                koniec: "18:30",
-                przedmiot: "Techniki komputerowe",
-                sala: "Teams",
-                kategoria: "wykład zdalny",
-                tydzien: "wszystkie"
-            },
             // Czwartek (4)
             {
                 dzien: 4,
@@ -741,7 +732,117 @@ const planyZnajomych = [
             }
         ]
     },
-        {
+    {
+        imie: "Magda",
+        kierunek: "Psychologia",
+        zajecia: [
+            // Poniedziałek (1)
+            {
+                dzien: 1, // 1 = Poniedziałek, 2 = Wtorek, 3 = Środa, 4 = Czwartek, 5 = Piątek
+                start: "11:30",
+                koniec: "13:00",
+                przedmiot: "English for Psychology",
+                sala: "134, bud. Ing3-WCH",
+                kategoria: "lektorat",
+                tydzien: "wszystkie"
+            },
+            {
+                dzien: 1,
+                start: "13:15",
+                koniec: "14:45",
+                przedmiot: "Osobowość",
+                sala: "0.04, bud. Ing6",
+                kategoria: "ćwiczenia",
+                tydzien: "wszystkie"
+            },
+            // Wtorek (2)
+            {
+                dzien: 2,
+                start: "13:15",
+                koniec: "14:45",
+                przedmiot: "Psychologia społeczna II",
+                sala: "6.01, bud. Ing6",
+                kategoria: "wykład",
+                tydzien: "wszystkie"
+            },
+            // Środa (3)
+            {
+                dzien: 3,
+                start: "11:30",
+                koniec: "13:00",
+                przedmiot: "Różnice indywidualne",
+                sala: "6.01, bud. Ing6",
+                kategoria: "wykład",
+                tydzien: "wszystkie"
+            },
+            {
+                dzien: 3,
+                start: "13:15",
+                koniec: "14:45",
+                przedmiot: "Różnice indywidualne",
+                sala: "1.09, bud. Ing6",
+                kategoria: "ćwiczenia",
+                tydzien: "wszystkie"
+            },
+            {
+                dzien: 3,
+                start: "15:00",
+                koniec: "16:30",
+                przedmiot: "Psychologia rozwoju",
+                sala: "6.01, bud. Ing6",
+                kategoria: "wykład",
+                tydzien: "wszystkie"
+            },
+            {
+                dzien: 3,
+                start: "16:45",
+                koniec: "18:15",
+                przedmiot: "Pomiar w psychologii I",
+                sala: "6.01, bud. Ing6",
+                kategoria: "wykład",
+                tydzien: "wszystkie"
+            },
+            // Czwartek (4)
+            {
+                dzien: 4,
+                start: "08:45",
+                koniec: "10:15",
+                przedmiot: "English for Psychology",
+                sala: "134, bud. Ing3-WCH",
+                kategoria: "lektorat",
+                tydzien: "wszystkie"
+            },
+            {
+                dzien: 4,
+                start: "13:15",
+                koniec: "14:45",
+                przedmiot: "Psychologia rozwoju",
+                sala: "0.04, bud. Ing6",
+                kategoria: "ćwiczenia",
+                tydzien: "wszystkie"
+            },
+            {
+                dzien: 4,
+                start: "15:00",
+                koniec: "16:30",
+                przedmiot: "Pomiar w psychologii I",
+                sala: "0.03, bud. Ing6",
+                kategoria: "ćwiczenia",
+                tydzien: "wszystkie"
+            },
+            // Piątek (5)
+            {
+                dzien: 5,
+                start: "11:30",
+                koniec: "13:00",
+                przedmiot: "Psychologia społeczna II",
+                sala: "0.04, bud. Ing6",
+                kategoria: "ćwiczenia",
+                tydzien: "wszystkie"
+            }
+        ]
+    },
+    {
         imie: "Kuba",
         kierunek: "Teleinformatyka",
         zajecia: [
