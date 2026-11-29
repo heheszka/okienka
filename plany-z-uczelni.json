@@ -419,9 +419,9 @@
       "dzien": 4,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład zdalny",
+      "kategoria": "wykład",
       "przedmiot": "Rachunkowość",
-      "sala": "Online"
+      "sala": ""
     },
     {
       "data": "2026-10-30",
