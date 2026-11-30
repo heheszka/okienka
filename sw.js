@@ -1,4 +1,4 @@
-const NAZWA_CACHE = "okienka-v9";
+const NAZWA_CACHE = "okienka-v10";
 
 const plikiDoZapisu = new Array(
     "./",
@@ -39,8 +39,7 @@ self.addEventListener("activate", event => {
 });
 
 self.addEventListener("fetch", event => {
-    // Nie zapisuj w cache zapytań do API (tym zajmuje się localStorage)
-    if (event.request.url.includes("/api/")) return;
+    if (!event.request.url.startsWith(self.location.origin)) return;
 
     event.respondWith(
         fetch(event.request)

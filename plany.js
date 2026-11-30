@@ -2,6 +2,7 @@ const planyZnajomych = [
     {
         imie: "Ola",
         kierunek: "Finanse i rachunkowość",
+        uczelnia: "uek",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -120,6 +121,7 @@ const planyZnajomych = [
     {
         imie: "Lena",
         kierunek: "Fizyka techniczna",
+        uczelnia: "agh",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -219,6 +221,7 @@ const planyZnajomych = [
     {
         imie: "Natala",
         kierunek: "Informatyka społeczna",
+        uczelnia: "agh",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -334,6 +337,7 @@ const planyZnajomych = [
     {
         imie: "Klara",
         kierunek: "Ekonomia",
+        uczelnia: "uj",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -448,6 +452,7 @@ const planyZnajomych = [
         {
         imie: "Jagoda",
         kierunek: "Architektura",
+        uczelnia: "pk",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -546,6 +551,7 @@ const planyZnajomych = [
         {
         imie: "Nina",
         kierunek: "Prawo",
+        uczelnia: "uj",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -735,6 +741,7 @@ const planyZnajomych = [
     {
         imie: "Magda",
         kierunek: "Psychologia",
+        uczelnia: "uj",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -845,6 +852,7 @@ const planyZnajomych = [
     {
         imie: "Kuba",
         kierunek: "Teleinformatyka",
+        uczelnia: "agh",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -967,6 +975,7 @@ const planyZnajomych = [
     {
         imie: "Wojtek",
         kierunek: "Automatyka i robotyka",
+        uczelnia: "agh",
         zajecia: [
             // Poniedziałek (1)
             {
@@ -1098,6 +1107,7 @@ const planyZnajomych = [
     {
         imie: "Szymon",
         kierunek: "Teleinformatyka",
+        uczelnia: "agh",
         zajecia: [
             // Poniedziałek (1)
             {

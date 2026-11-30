@@ -2,7 +2,9 @@ const fs = require("fs");
 
 // Tutaj dopisujesz linki .ics znajomych (klucz = dokładnie takie samo imię jak w plany.js)
 const zrodlaPlanow = {
-    "Ola": "https://" + "a2c" + ".uek.krakow.pl/api/calendar?url=https%3A%2F%2Fplanzajec.uek.krakow.pl%2Findex.php%3Ftyp%3DG%26id%3D188531%26okres%3D3&lektoraty=1"
+    "Ola": "https://" + "a2c" + ".uek.krakow.pl/api/calendar?url=https%3A%2F%2Fplanzajec.uek.krakow.pl%2Findex.php%3Ftyp%3DG%26id%3D188531%26okres%3D3&lektoraty=1",
+    "Kuba": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=155135&key=ev9nAaXbXSEYWM6xYp4E",
+    "Wojtek": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=153671&key=TzSaxGKDmWhGp6jk8LLc"
 };
 
 async function start() {
@@ -21,12 +23,12 @@ async function start() {
 
             if (res.ok) {
                 const tekst = await res.text();
-                const zajecia = parsujIcsUek(tekst);
+                const zajecia = parsujIcs(tekst);
                 if (zajecia.length > 0) {
                     wynikKoncowy[imie] = zajecia;
                     console.log(`Sukces! Pobrano ${zajecia.length} zajęć dla: ${imie}`);
                 } else {
-                    console.log("Pobrano odpowiedź, ale nie znaleziono zajęć. Początek odpowiedzi:", tekst.slice(0, 150));
+                    console.log("Brak zajęć w odpowiedzi dla:", imie);
                 }
             }
         } catch (err) {
@@ -37,7 +39,7 @@ async function start() {
     fs.writeFileSync("plany-z-uczelni.json", JSON.stringify(wynikKoncowy, null, 2));
 }
 
-function parsujIcsUek(tekst) {
+function parsujIcs(tekst) {
     const czystyTekst = tekst.replace(/\r?\n[ \t]/g, "");
     const linie = czystyTekst.split(/\r?\n/);
     const wynik = new Array();
@@ -48,6 +50,10 @@ function parsujIcsUek(tekst) {
             aktualne = {};
         } else if (linia === "END:VEVENT" && aktualne) {
             if (aktualne.data && aktualne.start && aktualne.koniec) {
+                if (aktualne.salaZOpisu) {
+                    aktualne.sala = aktualne.salaZOpisu;
+                }
+                delete aktualne.salaZOpisu;
                 wynik.push(aktualne);
             }
             aktualne = null;
@@ -60,8 +66,17 @@ function parsujIcsUek(tekst) {
                 if (p) { aktualne.koniec = p.czas; }
             } else if (linia.startsWith("SUMMARY")) {
                 const surowaNazwa = linia.split(":").slice(1).join(":").replace(/\\,/g, ",").trim();
-                aktualne.kategoria = wykryjKategorieUek(surowaNazwa);
-                aktualne.przedmiot = surowaNazwa.replace(/\s*\([^)]*\d+\/\d+\)\s*$/, "").trim();
+                const przetworzone = parsujNazweIKategorie(surowaNazwa);
+                aktualne.przedmiot = przetworzone.przedmiot;
+                aktualne.kategoria = przetworzone.kategoria;
+            } else if (linia.startsWith("DESCRIPTION")) {
+                const opis = linia.split(":").slice(1).join(":");
+                const dopasowanieSali = opis.match(/Sala:\s*([^\n\\]+)\\n([^\n\\]+)/i);
+                if (dopasowanieSali) {
+                    const numerSali = dopasowanieSali.at(1).trim();
+                    const budynek = dopasowanieSali.at(2).trim();
+                    aktualne.salaZOpisu = `${budynek}, s. ${numerSali}`;
+                }
             } else if (linia.startsWith("LOCATION")) {
                 let sala = linia.split(":").slice(1).join(":").replace(/\\,/g, ",").trim();
                 if (sala.toLowerCase().includes("moodle")) {
@@ -103,17 +118,39 @@ function wyciagnijDateICzas(linia) {
     };
 }
 
-function wykryjKategorieUek(nazwa) {
-    const n = nazwa.toLowerCase();
-    if (n.includes("(przen")) return "odwołane";
-    if (n.includes("-el")) return "wykład zdalny";
-    if (n.includes("(wyk")) return "wykład";
-    if (n.includes("(ćw")) return "ćwiczenia";
-    if (n.includes("(lab")) return "laboratorium";
-    if (n.includes("(konw")) return "konwersatorium";
-    if (n.includes("(lek")) return "lektorat";
-    if (n.includes("(egz")) return "egzamin";
-    return "inne";
+function parsujNazweIKategorie(surowa) {
+    const n = surowa.toLowerCase();
+
+    // 1. Obsługa prefiksów z USOS AGH (np. "W - Algebra", "CWA - Analiza", "CWL - Informatyka", "WF - ...")
+    const dopasowanieAgh = surowa.match(/^([A-ZŁŚĆŻŹŃ]{1,5})\s*-\s*(.+)$/);
+    if (dopasowanieAgh) {
+        const skrot = dopasowanieAgh.at(1).toUpperCase();
+        const czystaNazwa = dopasowanieAgh.at(2).trim();
+        let kat = "inne";
+
+        if (skrot === "W" || skrot === "WYK") kat = "wykład";
+        else if (skrot === "CWA" || skrot === "CW" || skrot === "ĆW" || skrot === "ĆWA") kat = "ćwiczenia";
+        else if (skrot === "CWL" || skrot === "L" || skrot === "LAB" || skrot === "CWP") kat = "laboratorium";
+        else if (skrot === "K" || skrot === "KON") kat = "konwersatorium";
+        else if (skrot === "LEK" || skrot === "JO") kat = "lektorat";
+        else if (skrot === "WF") kat = "WF";
+        else if (skrot === "EGZ") kat = "egzamin";
+
+        return { przedmiot: czystaNazwa, kategoria: kat };
+    }
+
+    let katUek = "inne";
+    if (n.includes("(przen")) katUek = "odwołane";
+    else if (n.includes("-el")) katUek = "wykład zdalny";
+    else if (n.includes("(wyk")) katUek = "wykład";
+    else if (n.includes("(ćw")) katUek = "ćwiczenia";
+    else if (n.includes("(lab")) katUek = "laboratorium";
+    else if (n.includes("(konw")) katUek = "konwersatorium";
+    else if (n.includes("(lek")) katUek = "lektorat";
+    else if (n.includes("(egz")) katUek = "egzamin";
+
+    const czystaUek = surowa.replace(/\s*\([^)]*\d+\/\d+\)\s*$/, "").trim();
+    return { przedmiot: czystaUek, kategoria: katUek };
 }
 
 start();

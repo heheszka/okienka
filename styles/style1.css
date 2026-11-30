@@ -280,3 +280,26 @@ body {
     font-size: 1.2rem;
 }
 
+.karta-glowna {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.karta-prawa {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.logo-uczelni {
+    height: 30px;
+    width: auto;
+    max-width: 65px;
+    object-fit: contain;
+    margin-top: 6px;
+}
+

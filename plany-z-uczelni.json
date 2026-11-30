@@ -5,8 +5,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -14,8 +14,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -23,8 +23,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład",
       "przedmiot": "Finanse",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -32,8 +32,8 @@
       "dzien": 5,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "wykład",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -41,8 +41,8 @@
       "dzien": 1,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 106"
     },
     {
@@ -50,8 +50,8 @@
       "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -59,8 +59,8 @@
       "dzien": 3,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 117 lab..komputerowe"
     },
     {
@@ -68,8 +68,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -77,8 +77,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -86,8 +86,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "odwołane",
       "przedmiot": "Matematyka",
+      "kategoria": "odwołane",
       "sala": ""
     },
     {
@@ -95,8 +95,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "odwołane",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "odwołane",
       "sala": ""
     },
     {
@@ -104,8 +104,8 @@
       "dzien": 4,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład",
       "przedmiot": "Prawa i obowiązki studenta",
+      "kategoria": "wykład",
       "sala": "Paw.S sala 9"
     },
     {
@@ -113,8 +113,8 @@
       "dzien": 4,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F CJ 309"
     },
     {
@@ -122,8 +122,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -131,8 +131,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład",
       "przedmiot": "Finanse",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -140,8 +140,8 @@
       "dzien": 5,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "wykład",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -149,8 +149,8 @@
       "dzien": 1,
       "start": "19:15",
       "koniec": "21:00",
-      "kategoria": "wykład",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -158,8 +158,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -167,8 +167,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -176,8 +176,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -185,8 +185,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -194,8 +194,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -203,8 +203,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -212,8 +212,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "odwołane",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "odwołane",
       "sala": ""
     },
     {
@@ -221,8 +221,8 @@
       "dzien": 4,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 102"
     },
     {
@@ -230,8 +230,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -239,8 +239,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "odwołane",
       "przedmiot": "Finanse",
+      "kategoria": "odwołane",
       "sala": ""
     },
     {
@@ -248,8 +248,8 @@
       "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -257,8 +257,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -266,8 +266,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "odwołane",
       "przedmiot": "Rachunkowość",
+      "kategoria": "odwołane",
       "sala": ""
     },
     {
@@ -275,8 +275,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -284,8 +284,8 @@
       "dzien": 3,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 117 lab..komputerowe"
     },
     {
@@ -293,8 +293,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -302,8 +302,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -311,8 +311,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -320,8 +320,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.C sala C"
     },
     {
@@ -329,8 +329,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -338,8 +338,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład",
       "przedmiot": "Finanse",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -347,8 +347,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "wykład",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -356,8 +356,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -365,8 +365,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "odwołane",
       "przedmiot": "Rachunkowość",
+      "kategoria": "odwołane",
       "sala": ""
     },
     {
@@ -374,8 +374,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -383,8 +383,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -392,8 +392,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -401,8 +401,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -410,8 +410,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -419,8 +419,8 @@
       "dzien": 4,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład",
       "sala": ""
     },
     {
@@ -428,8 +428,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -437,8 +437,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -446,8 +446,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -455,8 +455,8 @@
       "dzien": 5,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -464,8 +464,8 @@
       "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -473,8 +473,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -482,8 +482,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -491,8 +491,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -500,8 +500,8 @@
       "dzien": 3,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 117 lab..komputerowe"
     },
     {
@@ -509,8 +509,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -518,8 +518,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -527,8 +527,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -536,8 +536,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.C sala C"
     },
     {
@@ -545,8 +545,8 @@
       "dzien": 4,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 713  Kat.Bank./sala dyd."
     },
     {
@@ -554,8 +554,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -563,8 +563,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -572,8 +572,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -581,8 +581,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -590,8 +590,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -599,8 +599,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -608,8 +608,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -617,8 +617,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -626,8 +626,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -635,8 +635,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -644,8 +644,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -653,8 +653,8 @@
       "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -662,8 +662,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -671,8 +671,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -680,8 +680,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -689,8 +689,8 @@
       "dzien": 3,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 117 lab..komputerowe"
     },
     {
@@ -698,8 +698,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -707,8 +707,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -716,8 +716,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -725,8 +725,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.C sala C"
     },
     {
@@ -734,8 +734,8 @@
       "dzien": 4,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Rakowicka 16 sala -103"
     },
     {
@@ -743,8 +743,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -752,8 +752,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -761,8 +761,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -770,8 +770,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -779,8 +779,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -788,8 +788,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -797,8 +797,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -806,8 +806,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -815,8 +815,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -824,8 +824,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -833,8 +833,8 @@
       "dzien": 4,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -842,8 +842,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -851,8 +851,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -860,8 +860,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "odwołane",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "odwołane",
       "sala": ""
     },
     {
@@ -869,8 +869,8 @@
       "dzien": 1,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.S sala 7"
     },
     {
@@ -878,8 +878,8 @@
       "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -887,8 +887,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -896,8 +896,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -905,8 +905,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "19:15",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -914,8 +914,8 @@
       "dzien": 3,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 117 lab..komputerowe"
     },
     {
@@ -923,8 +923,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -932,8 +932,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -941,8 +941,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -950,8 +950,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -959,8 +959,8 @@
       "dzien": 4,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Rakowicka 16 sala -103"
     },
     {
@@ -968,8 +968,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -977,8 +977,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -986,8 +986,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -995,8 +995,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1004,8 +1004,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1013,8 +1013,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1022,8 +1022,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -1031,8 +1031,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -1040,8 +1040,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -1049,8 +1049,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.C sala C"
     },
     {
@@ -1058,8 +1058,8 @@
       "dzien": 4,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -1067,8 +1067,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1076,8 +1076,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1085,8 +1085,8 @@
       "dzien": 5,
       "start": "11:30",
       "koniec": "12:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1094,8 +1094,8 @@
       "dzien": 5,
       "start": "12:15",
       "koniec": "14:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1103,8 +1103,8 @@
       "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -1112,8 +1112,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1121,8 +1121,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1130,8 +1130,8 @@
       "dzien": 3,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 117 lab..komputerowe"
     },
     {
@@ -1139,8 +1139,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -1148,8 +1148,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -1157,8 +1157,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -1166,8 +1166,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -1175,8 +1175,8 @@
       "dzien": 4,
       "start": "13:15",
       "koniec": "14:45",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Rakowicka 16 sala -103"
     },
     {
@@ -1184,8 +1184,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1193,8 +1193,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1202,8 +1202,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1211,8 +1211,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1220,8 +1220,8 @@
       "dzien": 2,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1229,8 +1229,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -1238,8 +1238,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.C sala C"
     },
     {
@@ -1247,8 +1247,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1256,8 +1256,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1265,8 +1265,8 @@
       "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -1274,8 +1274,8 @@
       "dzien": 1,
       "start": "20:15",
       "koniec": "21:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "ćwiczenia",
       "sala": "Bibl. 440"
     },
     {
@@ -1283,8 +1283,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1292,8 +1292,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1301,8 +1301,8 @@
       "dzien": 3,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 117 lab..komputerowe"
     },
     {
@@ -1310,8 +1310,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -1319,8 +1319,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -1328,8 +1328,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -1337,8 +1337,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia na moodlu",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia na moodlu",
       "sala": "Moodle"
     },
     {
@@ -1346,8 +1346,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1355,8 +1355,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1364,8 +1364,8 @@
       "dzien": 2,
       "start": "15:00",
       "koniec": "16:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Matematyka",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1373,8 +1373,8 @@
       "dzien": 2,
       "start": "16:45",
       "koniec": "18:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1382,8 +1382,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Rachunkowość",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 616"
     },
     {
@@ -1391,8 +1391,8 @@
       "dzien": 3,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Finanse",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 307"
     },
     {
@@ -1400,8 +1400,8 @@
       "dzien": 3,
       "start": "15:45",
       "koniec": "16:30",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.A 09 lab..komputerowe"
     },
     {
@@ -1409,8 +1409,8 @@
       "dzien": 4,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.F 515"
     },
     {
@@ -1418,8 +1418,8 @@
       "dzien": 4,
       "start": "11:30",
       "koniec": "13:00",
-      "kategoria": "ćwiczenia",
       "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
       "sala": "Paw.C sala C"
     },
     {
@@ -1427,8 +1427,8 @@
       "dzien": 5,
       "start": "08:00",
       "koniec": "09:30",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Podstawy prawa",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1436,8 +1436,8 @@
       "dzien": 5,
       "start": "09:45",
       "koniec": "11:15",
-      "kategoria": "wykład zdalny",
       "przedmiot": "Finanse",
+      "kategoria": "wykład zdalny",
       "sala": "Online"
     },
     {
@@ -1445,8 +1445,8 @@
       "dzien": 3,
       "start": "09:45",
       "koniec": "12:15",
-      "kategoria": "egzamin",
       "przedmiot": "Matematyka",
+      "kategoria": "egzamin",
       "sala": "Paw.C sala D, Paw.C sala E, Paw.C sala F"
     },
     {
@@ -1454,8 +1454,8 @@
       "dzien": 2,
       "start": "09:45",
       "koniec": "13:00",
-      "kategoria": "egzamin",
       "przedmiot": "Podstawy ekonomii środowiska",
+      "kategoria": "egzamin",
       "sala": "Paw.C sala D"
     },
     {
@@ -1463,9 +1463,1669 @@
       "dzien": 4,
       "start": "08:45",
       "koniec": "11:15",
-      "kategoria": "egzamin",
       "przedmiot": "Matematyka",
+      "kategoria": "egzamin",
       "sala": "Paw.C  Nowa Aula, Paw.C sala D, Paw.C sala E, Paw.C sala F"
+    }
+  ],
+  "Kuba": [
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "ćwiczenia",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "C-7, s. 1.09"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-01",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "10:15",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2026-12-01",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "wykład",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "wykład",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "laboratorium",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-9, s. 102"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-03",
+      "dzien": 4,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-5, s. 1"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "wykład",
+      "data": "2026-12-03",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "wykład",
+      "data": "2026-12-03",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-7, s. 1.9"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-03",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2026-12-07",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-07",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "C-7, s. 1.09"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-12-07",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-08",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "10:15",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2026-12-08",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "wykład",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "wykład",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:00",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "laboratorium",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-9, s. 102"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-10",
+      "dzien": 4,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-5, s. 1"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "wykład",
+      "data": "2026-12-10",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "wykład",
+      "data": "2026-12-10",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-7, s. 1.9"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-10",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "C-7, s. 1.09"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "10:15",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "laboratorium",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-9, s. 102"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "wykład",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "wykład",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-7, s. 1.9"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "C-7, s. 1.09"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "10:15",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2027-01-04",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-04",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "C-7, s. 1.09"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-04",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-05",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "10:15",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-05",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "wykład",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "12:15",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "12:15",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "laboratorium",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-9, s. 102"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "C-7, s. 1.09"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "10:15",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "laboratorium",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-9, s. 102"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "wykład",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "wykład",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-7, s. 1.9"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "C-7, s. 1.09"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "laboratorium",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-9, s. 102"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "wykład",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "wykład",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-7, s. 1.9"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "wykład",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-6, s. 302"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "10:15",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "12:30",
+      "koniec": "14:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:00",
+      "sala": "B-9, s. 011"
+    },
+    {
+      "przedmiot": "Architektura komputerów i systemy operacyjne",
+      "kategoria": "laboratorium",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-9, s. 102"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "wykład",
+      "data": "2027-01-28",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "10:30",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Podstawy telekomunikacji",
+      "kategoria": "wykład",
+      "data": "2027-01-28",
+      "dzien": 4,
+      "start": "10:30",
+      "koniec": "11:15",
+      "sala": "D-6, s. 201"
+    },
+    {
+      "przedmiot": "Algebra",
+      "kategoria": "wykład",
+      "data": "2027-01-28",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-7, s. 1.9"
+    },
+    {
+      "przedmiot": "Wprowadzenie do sieci Internet",
+      "kategoria": "laboratorium",
+      "data": "2027-01-28",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-9, s. 111"
+    }
+  ],
+  "Wojtek": [
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-7, s. 2.1"
+    },
+    {
+      "przedmiot": "Eksploracja danych",
+      "kategoria": "wykład",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Eksploracja danych",
+      "kategoria": "laboratorium",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 201a"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-11-30",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "18:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-12-01",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-01",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-4, s. 313"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "laboratorium",
+      "data": "2026-12-01",
+      "dzien": 2,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "H-B1B2, s. 132b"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2026-12-01",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "09:30",
+      "koniec": "11:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-02",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-10, s. 1"
+    },
+    {
+      "przedmiot": "Wprowadzenie do automatyki i robotyki",
+      "kategoria": "wykład",
+      "data": "2026-12-03",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "wykład",
+      "data": "2026-12-04",
+      "dzien": 5,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-2, s. 123"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "wykład",
+      "data": "2026-12-04",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-04",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-7, s. 4.16"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-07",
+      "dzien": 1,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-7, s. 2.1"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-12-07",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-12-07",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "18:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-12-08",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-08",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-4, s. 313"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2026-12-08",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "09:30",
+      "koniec": "11:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-09",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-10, s. 1"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-10",
+      "dzien": 4,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Wprowadzenie do automatyki i robotyki",
+      "kategoria": "wykład",
+      "data": "2026-12-10",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "wykład",
+      "data": "2026-12-11",
+      "dzien": 5,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-2, s. 123"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "wykład",
+      "data": "2026-12-11",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-11",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-7, s. 4.16"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-7, s. 2.1"
+    },
+    {
+      "przedmiot": "Eksploracja danych",
+      "kategoria": "laboratorium",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 201a"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "18:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-4, s. 313"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "laboratorium",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "H-B1B2, s. 132b"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "09:30",
+      "koniec": "11:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-10, s. 1"
+    },
+    {
+      "przedmiot": "Wprowadzenie do automatyki i robotyki",
+      "kategoria": "wykład",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "wykład",
+      "data": "2026-12-18",
+      "dzien": 5,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-2, s. 123"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "wykład",
+      "data": "2026-12-18",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-18",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-7, s. 4.16"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-7, s. 2.1"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "18:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-4, s. 313"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-04",
+      "dzien": 1,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-7, s. 2.1"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-04",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-04",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "18:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-05",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-05",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-4, s. 313"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-05",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "09:30",
+      "koniec": "11:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-10, s. 1"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "wykład",
+      "data": "2027-01-08",
+      "dzien": 5,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-2, s. 123"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "wykład",
+      "data": "2027-01-08",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-08",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-7, s. 4.16"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-7, s. 2.1"
+    },
+    {
+      "przedmiot": "Eksploracja danych",
+      "kategoria": "laboratorium",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 201a"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "18:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-4, s. 313"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "laboratorium",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "H-B1B2, s. 132b"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "09:30",
+      "koniec": "11:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-10, s. 1"
+    },
+    {
+      "przedmiot": "Wprowadzenie do automatyki i robotyki",
+      "kategoria": "wykład",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
+      "kategoria": "wykład",
+      "data": "2027-01-15",
+      "dzien": 5,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-2, s. 123"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "wykład",
+      "data": "2027-01-15",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Algebra liniowa",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-15",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-7, s. 4.16"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-7, s. 2.1"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "19:15",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "B-4, s. 313"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "09:30",
+      "koniec": "11:00",
+      "sala": "U-13, s. Hala"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "D-10, s. 1"
+    },
+    {
+      "przedmiot": "Analiza matematyczna",
+      "kategoria": "wykład",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Wprowadzenie do automatyki i robotyki",
+      "kategoria": "wykład",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "B-1, s. 121"
+    },
+    {
+      "przedmiot": "Eksploracja danych",
+      "kategoria": "laboratorium",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 201a"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "17:30",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Fizyka 1",
+      "kategoria": "wykład",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "17:45",
+      "koniec": "19:15",
+      "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "wykład",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "H-B1B2, s. H24"
+    },
+    {
+      "przedmiot": "Wychowanie fizyczne 1",
+      "kategoria": "WF",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "09:30",
+      "koniec": "11:00",
+      "sala": "U-13, s. Hala"
     }
   ]
 }

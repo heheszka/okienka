@@ -10,6 +10,14 @@ const priorytetStatusu = {
     wolne: 6
 };
 
+const logaUczelni = {
+    "agh": "images/loga_uczelni/logo-agh.png",
+    "uek": "images/loga_uczelni/logo-uek.png",
+    "uj": "images/loga_uczelni/logo-uj.png",
+    "pk": "images/loga_uczelni/logo-pk.png"
+};
+
+
 const nazwyDni = ["Niedziela", "Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota"];
 
 // Słownik mapujący nazwy kategorii na klasy CSS
@@ -97,6 +105,7 @@ function odswiezEkran() {
     const wyniki = planyZnajomych.map(osoba => ({
         imie: osoba.imie,
         kierunek: osoba.kierunek || "",
+        uczelnia: osoba.uczelnia || "",
         zajecia: osoba.zajecia,
         ...sprawdzStatusOsoby(osoba, wybranyTydzien)
     })).sort((a, b) => priorytetStatusu[a.status] - priorytetStatusu[b.status]);
@@ -106,13 +115,21 @@ function odswiezEkran() {
         const czyOtwarta = otwarteKarty.has(osoba.imie);
         karta.className = `karta ${osoba.status} ${czyOtwarta ? "rozwinieta" : ""}`;
 
+        const sciezkaLogo = logaUczelni[osoba.uczelnia.toLowerCase()];
+        const imgLogo = sciezkaLogo ? `<img src="${sciezkaLogo}" alt="${osoba.uczelnia}" class="logo-uczelni">` : "";
+
         karta.innerHTML = `
-        <div class="naglowek-karty">
-            <span class="imie">${osoba.imie}</span>
-            <span class="kierunek">${osoba.kierunek}</span>
+        <div class="karta-glowna">
+            <div class="karta-lewa">
+                <div class="imie">${osoba.imie}</div>
+                <div class="status">${osoba.etykieta}</div>
+                <div class="szczegoly">${osoba.szczegoly}</div>
+            </div>
+            <div class="karta-prawa">
+                <span class="kierunek">${osoba.kierunek}</span>
+                ${imgLogo}
+            </div>
         </div>
-        <div class="status">${osoba.etykieta}</div>
-        <div class="szczegoly">${osoba.szczegoly}</div>
         <div class="pelny-plan">
             ${generujHtmlPelnegoPlanu(osoba.zajecia)}
         </div>
