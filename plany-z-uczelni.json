@@ -429,8 +429,8 @@
       "start": "08:00",
       "koniec": "09:30",
       "przedmiot": "Podstawy prawa",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-10-30",
@@ -438,8 +438,8 @@
       "start": "09:45",
       "koniec": "11:15",
       "przedmiot": "Finanse",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-10-30",
@@ -447,8 +447,8 @@
       "start": "11:30",
       "koniec": "13:00",
       "przedmiot": "Podstawy ekonomii środowiska",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-10-30",
@@ -456,8 +456,8 @@
       "start": "13:15",
       "koniec": "14:45",
       "przedmiot": "Finanse",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-02",
@@ -1101,6 +1101,15 @@
     {
       "data": "2026-12-14",
       "dzien": 1,
+      "start": "16:45",
+      "koniec": "18:15",
+      "przedmiot": "Matematyka",
+      "kategoria": "ćwiczenia",
+      "sala": "Paw.F 111"
+    },
+    {
+      "data": "2026-12-14",
+      "dzien": 1,
       "start": "18:30",
       "koniec": "20:00",
       "przedmiot": "Podstawy prawa",
@@ -1230,8 +1239,8 @@
       "start": "09:45",
       "koniec": "11:15",
       "przedmiot": "Matematyka",
-      "kategoria": "ćwiczenia",
-      "sala": "Paw.F 515"
+      "kategoria": "odwołane",
+      "sala": ""
     },
     {
       "data": "2027-01-07",
