@@ -1479,51 +1479,6 @@
   ],
   "Kuba": [
     {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "wykład",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "ćwiczenia",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 1.09"
-    },
-    {
-      "przedmiot": "Podstawy informatyki",
-      "kategoria": "laboratorium",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "D-6, s. 302"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-01",
-      "dzien": 2,
-      "start": "08:00",
-      "koniec": "10:15",
-      "sala": "B-9, s. 011"
-    },
-    {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2026-12-01",
-      "dzien": 2,
-      "start": "12:30",
-      "koniec": "14:00",
-      "sala": "U-13, s. Hala"
-    },
-    {
       "przedmiot": "Architektura komputerów i systemy operacyjne",
       "kategoria": "wykład",
       "data": "2026-12-02",
@@ -2290,87 +2245,6 @@
     }
   ],
   "Wojtek": [
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "B-7, s. 2.1"
-    },
-    {
-      "przedmiot": "Eksploracja danych",
-      "kategoria": "wykład",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "H-B1B2, s. H24"
-    },
-    {
-      "przedmiot": "Eksploracja danych",
-      "kategoria": "laboratorium",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-3, s. 201a"
-    },
-    {
-      "przedmiot": "Fizyka 1",
-      "kategoria": "wykład",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "16:45",
-      "koniec": "17:30",
-      "sala": "D-10, s. 105"
-    },
-    {
-      "przedmiot": "Fizyka 1",
-      "kategoria": "wykład",
-      "data": "2026-11-30",
-      "dzien": 1,
-      "start": "17:45",
-      "koniec": "18:30",
-      "sala": "D-10, s. 105"
-    },
-    {
-      "przedmiot": "Wstęp do informatyki",
-      "kategoria": "laboratorium",
-      "data": "2026-12-01",
-      "dzien": 2,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-3, s. 112"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-01",
-      "dzien": 2,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "B-4, s. 313"
-    },
-    {
-      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
-      "kategoria": "laboratorium",
-      "data": "2026-12-01",
-      "dzien": 2,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "H-B1B2, s. 132b"
-    },
-    {
-      "przedmiot": "Wstęp do informatyki",
-      "kategoria": "wykład",
-      "data": "2026-12-01",
-      "dzien": 2,
-      "start": "16:45",
-      "koniec": "18:15",
-      "sala": "H-B1B2, s. H24"
-    },
     {
       "przedmiot": "Wychowanie fizyczne 1",
       "kategoria": "WF",
