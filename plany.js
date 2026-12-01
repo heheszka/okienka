@@ -251,14 +251,6 @@ const planyZnajomych = [
             // Wtorek (2)
             {
                 dzien: 2,
-                start: "07:00",
-                koniec: "09:15",
-                przedmiot: "Francuski",
-                kategoria: "lektorat",
-                tydzien: "wszystkie"
-            },
-            {
-                dzien: 2,
                 start: "09:45",
                 koniec: "11:15",
                 przedmiot: "Środowisko R w badaniach socjologicznych",
@@ -296,6 +288,14 @@ const planyZnajomych = [
                 koniec: "16:30",
                 przedmiot: "Bazy danych",
                 kategoria: "ćwiczenia",
+                tydzien: "wszystkie"
+            },
+            {
+                dzien: 3,
+                start: "17:45",
+                koniec: "20:00",
+                przedmiot: "Francuski",
+                kategoria: "lektorat",
                 tydzien: "wszystkie"
             },
             // Czwartek (4)
