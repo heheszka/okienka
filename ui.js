@@ -1,4 +1,4 @@
-let wybranyTydzien = null;
+let przesuniecieTygodnia = 0;
 const otwarteKarty = new Set();
 
 const priorytetStatusu = {
@@ -16,7 +16,6 @@ const logaUczelni = {
     "uj": "images/loga_uczelni/logo-uj.png",
     "pk": "images/loga_uczelni/logo-pk.png"
 };
-
 
 const nazwyDni = ["Niedziela", "Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota"];
 
@@ -40,35 +39,50 @@ function pobierzKlaseKategorii(kategoria) {
     return koloryKategorii[klucz] || koloryKategorii.domyslny;
 }
 
-function ustawTydzien(typ) {
-    wybranyTydzien = typ;
+// Zwraca daty Poniedziałku i Niedzieli dla wybranego przesunięcia (0, 1 lub 2)
+function pobierzZakresTygodnia(offsetTygodni) {
+    const teraz = new Date();
+    const dzienTyg = teraz.getDay() || 7; // Pn = 1 ... Nd = 7
+    const pon = new Date(teraz.getFullYear(), teraz.getMonth(), teraz.getDate() - (dzienTyg - 1) + (offsetTygodni * 7));
+    const nd = new Date(pon.getFullYear(), pon.getMonth(), pon.getDate() + 6);
+    return { pon, nd };
+}
+
+// Wpisuje małe daty pod napisami na przyciskach, np. (30.11 - 6.12)
+function aktualizujEtykietyTygodni() {
+    const formatKrotki = (d) => `${d.getDate()}.${String(d.getMonth() + 1).padStart(2, "0")}`;
+
+    [0, 1, 2].forEach(offset => {
+        const el = document.getElementById(`daty-tydz-${offset}`);
+        if (el) {
+            const { pon, nd } = pobierzZakresTygodnia(offset);
+            el.textContent = `(${formatKrotki(pon)} - ${formatKrotki(nd)})`;
+        }
+    });
+}
+
+function ustawPrzesuniecieTygodnia(offset, kliknietyBtn) {
+    przesuniecieTygodnia = offset;
     document.querySelectorAll('.kontrolki button').forEach(b => b.classList.remove('aktywny'));
-    if (typ === null) document.getElementById('btn-auto').classList.add('aktywny');
-    if (typ === 'parzysty') document.getElementById('btn-parz').classList.add('aktywny');
-    if (typ === 'nieparzysty') document.getElementById('btn-nieparz').classList.add('aktywny');
+    kliknietyBtn.classList.add('aktywny');
     odswiezEkran();
 }
 
 // Funkcja budująca HTML całego planu danej osoby (z kolorami kategorii)
 function generujHtmlPelnegoPlanu(zajecia) {
-    const aktywnyTydzien = wybranyTydzien || pobierzTypTygodnia(new Date());
+    const { pon, nd } = pobierzZakresTygodnia(przesuniecieTygodnia);
+    const aktywnyTydzien = pobierzTypTygodnia(pon); // automatyczna parzystość dla wybranego tygodnia
     let html = "";
     const kolejnoscDni = new Array(1, 2, 3, 4, 5, 6, 0);
 
-    // Wyliczamy zakres dat bieżącego tygodnia (Poniedziałek - Niedziela) dla planów .ics
-    const teraz = new Date();
-    const dzienTyg = teraz.getDay() || 7; // Pn=1 ... Nd=7
-    const poniedzialek = new Date(teraz.getFullYear(), teraz.getMonth(), teraz.getDate() - (dzienTyg - 1));
-    const niedziela = new Date(poniedzialek.getFullYear(), poniedzialek.getMonth(), poniedzialek.getDate() + 6);
-    
-    const ponStr = `${poniedzialek.getFullYear()}-${String(poniedzialek.getMonth() + 1).padStart(2, "0")}-${String(poniedzialek.getDate()).padStart(2, "0")}`;
-    const ndStr = `${niedziela.getFullYear()}-${String(niedziela.getMonth() + 1).padStart(2, "0")}-${String(niedziela.getDate()).padStart(2, "0")}`;
+    const ponStr = `${pon.getFullYear()}-${String(pon.getMonth() + 1).padStart(2, "0")}-${String(pon.getDate()).padStart(2, "0")}`;
+    const ndStr = `${nd.getFullYear()}-${String(nd.getMonth() + 1).padStart(2, "0")}-${String(nd.getDate()).padStart(2, "0")}`;
 
     kolejnoscDni.forEach(dzien => {
         const zajeciaDnia = zajecia
             .filter(z => z.dzien === dzien)
             .filter(z => {
-                if (z.data) return z.data >= ponStr && z.data <= ndStr; // Tylko bieżący tydzień z .ics
+                if (z.data) return z.data >= ponStr && z.data <= ndStr; // Dla .ics sprawdzamy zakres dat wybranego tygodnia
                 return z.tydzien === "wszystkie" || z.tydzien === aktywnyTydzien;
             })
             .sort((a, b) => naMinuty(a.start) - naMinuty(b.start));
@@ -92,7 +106,6 @@ function generujHtmlPelnegoPlanu(zajecia) {
     return html || "<div style='color:#64748b'>Brak zajęć w tym tygodniu</div>";
 }
 
-
 function odswiezEkran() {
     const teraz = new Date();
     const dniKrotkie = ["Nd", "Pon", "Wt", "Śr", "Czw", "Pt", "Sob"];
@@ -107,7 +120,7 @@ function odswiezEkran() {
         kierunek: osoba.kierunek || "",
         uczelnia: osoba.uczelnia || "",
         zajecia: osoba.zajecia,
-        ...sprawdzStatusOsoby(osoba, wybranyTydzien)
+        ...sprawdzStatusOsoby(osoba, null)
     })).sort((a, b) => priorytetStatusu[a.status] - priorytetStatusu[b.status]);
 
     wyniki.forEach(osoba => {
@@ -148,6 +161,7 @@ function odswiezEkran() {
         kontener.appendChild(karta);
     });
 }
+
 // 1. Na start: do sztywnych planów z plany.js doklejamy dodatkowe.js (zapas na wypadek awarii)
 if (typeof dodatkoweZajecia !== "undefined") {
     planyZnajomych.forEach(osoba => {
@@ -157,6 +171,7 @@ if (typeof dodatkoweZajecia !== "undefined") {
     });
 }
 
+aktualizujEtykietyTygodni();
 odswiezEkran();
 setInterval(odswiezEkran, 30000);
 
@@ -181,7 +196,6 @@ async function wczytajPlanyZUczelni() {
                     const ekstra = (typeof dodatkoweZajecia !== "undefined" && dodatkoweZajecia[osoba.imie])
                         ? dodatkoweZajecia[osoba.imie]
                         : new Array();
-                    // Zastępujemy sztywny plan nowym z uczelni + dodajemy ekstra zajęcia
                     osoba.zajecia = new Array(...pobranePlany[osoba.imie], ...ekstra);
                 }
             });

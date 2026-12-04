@@ -30,11 +30,25 @@ h1 {
     font-weight: 600;
 }
 
-/* Pasek przełączania tygodnia */
 .kontrolki {
     display: flex;
     gap: 8px;
     margin-bottom: 16px;
+}
+
+.kontrolki button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 8px 4px;
+}
+
+.zakres-dat {
+    font-size: 0.7rem;
+    font-weight: 500;
+    opacity: 0.8;
 }
 
 button {

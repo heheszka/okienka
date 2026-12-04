@@ -20,10 +20,20 @@
         </header>
 
         <div class="kontrolki">
-            <button id="btn-auto" class="aktywny" onclick="ustawTydzien(null)">Aktualny tydzień</button>
-            <button id="btn-parz" onclick="ustawTydzien('parzysty')">Parzysty</button>
-            <button id="btn-nieparz" onclick="ustawTydzien('nieparzysty')">Nieparzysty</button>
+            <button id="btn-tydz-0" class="aktywny" onclick="ustawPrzesuniecieTygodnia(0, this)">
+                <span>Aktualny</span>
+                <small id="daty-tydz-0" class="zakres-dat">--.-- - --.--</small>
+            </button>
+            <button id="btn-tydz-1" onclick="ustawPrzesuniecieTygodnia(1, this)">
+                <span>Następny</span>
+                <small id="daty-tydz-1" class="zakres-dat">--.-- - --.--</small>
+            </button>
+            <button id="btn-tydz-2" onclick="ustawPrzesuniecieTygodnia(2, this)">
+                <span>Za 2 tyg.</span>
+                <small id="daty-tydz-2" class="zakres-dat">--.-- - --.--</small>
+            </button>
         </div>
+
 
         <div id="lista-znajomych" class="lista"></div>
     </div>
