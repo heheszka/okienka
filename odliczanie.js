@@ -1,8 +1,6 @@
 // Konfiguracja świąt i imprez (miesiąc 1-12, dzień 1-31)
 const wydarzenia = new Array(
     // --- NASZE IMPREZY 2026 ---
-    { miesiac: 11, dzien: 19, nazwa: "Akademikowy Zlot Cweli i Cwelinek", typ: "impreza" },
-    { miesiac: 11, dzien: 28, nazwa: "Szondrzejki", typ: "impreza" },
     { miesiac: 12, dzien: 4, nazwa: "Heated Rivalry Party", typ: "impreza" },
     { miesiac: 12, dzien: 31, nazwa: "Szonwester", typ: "impreza" },
 
@@ -15,7 +13,18 @@ const wydarzenia = new Array(
     { miesiac: 11, dzien: 11, nazwa: "Święto Niepodległości", typ: "swieto" },
     { miesiac: 12, dzien: 24, nazwa: "Wigilia Bożego Narodzenia", typ: "swieto" },
     { miesiac: 12, dzien: 25, nazwa: "Boże Narodzenie (1. dzień)", typ: "swieto" },
-    { miesiac: 12, dzien: 26, nazwa: "Boże Narodzenie (2. dzień)", typ: "swieto" }
+    { miesiac: 12, dzien: 26, nazwa: "Boże Narodzenie (2. dzień)", typ: "swieto" },
+
+    // --- URODZINY ---
+    { miesiac: 2, dzien: 28, nazwa: "Urodziny Szymona", typ: "urodziny" },
+    { miesiac: 3, dzien: 6, nazwa: "Urodziny Magdy", typ: "urodziny" },
+    { miesiac: 3, dzien: 10, nazwa: "Urodziny Oli", typ: "urodziny" },
+    { miesiac: 5, dzien: 28, nazwa: "Urodziny Kuby", typ: "urodziny" },
+    { miesiac: 7, dzien: 7, nazwa: "Urodziny Natalii", typ: "urodziny" },
+    { miesiac: 7, dzien: 14, nazwa: "Urodziny Niny", typ: "urodziny" },
+    { miesiac: 7, dzien: 21, nazwa: "Urodziny Jagody", typ: "urodziny" },
+    { miesiac: 9, dzien: 6, nazwa: "Urodziny Wojtka", typ: "urodziny" },
+    { miesiac: 9, dzien: 27, nazwa: "Urodziny Klary i Leny", typ: "urodziny" },
 );
 
 const nazwyMiesiecy = new Array(
@@ -115,7 +124,10 @@ function generujKalendarz() {
 
     // Legenda pod kalendarzem dla bieżącego miesiąca
     wydarzeniaMiesiaca.forEach(w => {
-        const kolorKropki = w.typ === "impreza" ? "#9333ea" : "#ef4444";
+        let kolorKropki = "#ef4444"; // domyślnie czerwony (święto)
+        if (w.typ === "impreza") kolorKropki = "#9333ea"; // fioletowy
+        if (w.typ === "urodziny") kolorKropki = "linear-gradient(135deg, #ef4444, #f59e0b, #22c55e, #3b82f6, #a855f7)"; // tęczowy
+
         legenda.innerHTML += `
             <div class="legenda-wiersz">
                 <span class="legenda-kropka" style="background: ${kolorKropki}"></span>
@@ -125,41 +137,63 @@ function generujKalendarz() {
     });
 }
 
-async function sprawdzPrzypomnienieOImprezie() {
-    if (!("Notification" in window)) return;
-
-    // Prosimy o zgodę na powiadomienia przy pierwszym wejściu
-    if (Notification.permission === "default") {
-        await Notification.requestPermission();
+async function wlaczPowiadomieniaRecznie() {
+    const statusEl = document.getElementById("status-powiadomien");
+    if (!("Notification" in window)) {
+        statusEl.textContent = "Twoja przeglądarka nie obsługuje powiadomień.";
+        return;
     }
+
+    const zgoda = await Notification.requestPermission();
+    if (zgoda === "granted") {
+        statusEl.textContent = "✅ Powiadomienia włączone!";
+        wyslijPowiadomienieMobilne("Okienka na Studiach", "🎉 Powiadomienia działają poprawnie!");
+        sprawdzPrzypomnienieOImprezie();
+    } else {
+        statusEl.textContent = "❌ Zablokowano powiadomienia w ustawieniach telefonu.";
+    }
+}
+
+async function wyslijPowiadomienieMobilne(tytul, tresc) {
     if (Notification.permission !== "granted") return;
+
+    // Na telefonie używamy Service Workera, a na komputerze zapasowo zwykłego Notification
+    if ("serviceWorker" in navigator) {
+        const reg = await navigator.serviceWorker.ready;
+        reg.showNotification(tytul, {
+            body: tresc,
+            icon: "images/ikona-192.png",
+            badge: "images/ikona-192.png",
+            vibrate: [200, 100, 200]
+        });
+    } else {
+        new Notification(tytul, { body: tresc, icon: "images/ikona-192.png" });
+    }
+}
+
+async function sprawdzPrzypomnienieOImprezie() {
+    if (!("Notification" in window) || Notification.permission !== "granted") return;
 
     const teraz = new Date();
     const dzisPolnoc = new Date(teraz.getFullYear(), teraz.getMonth(), teraz.getDate());
     const dzisKlucz = dzisPolnoc.toISOString().slice(0, 10);
 
-    // Sprawdzamy tylko wydarzenia z typ: "impreza" (pomijamy święta)
-    const imprezy = wydarzenia.filter(w => w.typ === "impreza");
+    const wydarzeniaDoPrzypomnienia = wydarzenia.filter(w => w.typ === "impreza" || w.typ === "urodziny");
 
-    imprezy.forEach(imp => {
+    for (const imp of wydarzeniaDoPrzypomnienia) {
         const dataImp = new Date(teraz.getFullYear(), imp.miesiac - 1, imp.dzien);
         const roznicaDni = Math.round((dataImp - dzisPolnoc) / (1000 * 60 * 60 * 24));
         const kluczPowiadomienia = `przypomnienie_${imp.nazwa}_${dzisKlucz}`;
 
-        // Jeśli impreza jest DZIŚ (0) lub JUTRO (1) i jeszcze dziś nie przypominano
         if ((roznicaDni === 0 || roznicaDni === 1) && !localStorage.getItem(kluczPowiadomienia)) {
             const tekst = roznicaDni === 0
                 ? `🎉 Dzisiaj: ${imp.nazwa}!`
                 : `⏰ Przypomnienie: Jutro ${imp.nazwa}!`;
 
-            new Notification("Okienka na Studiach", {
-                body: tekst,
-                icon: "images/ikona-192.png"
-            });
-
+            await wyslijPowiadomienieMobilne("Okienka na Studiach", tekst);
             localStorage.setItem(kluczPowiadomienia, "wyslano");
         }
-    });
+    }
 }
 
 // Uruchamiamy wszystko od razu i sprawdzamy co minutę

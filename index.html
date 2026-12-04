@@ -14,24 +14,26 @@
 <body>
     <!-- EKRAN 1: Główny (Okienka) -->
     <div id="ekran-okienka" class="ekran aktywny">
-        <header>
-            <h1>Kto ma okienko?</h1>
-            <div id="zegar">--:--</div>
-        </header>
+        <div class="gorny-pasek">
+            <header>
+                <h1>Kto ma okienko?</h1>
+                <div id="zegar">--:--</div>
+            </header>
 
-        <div class="kontrolki">
-            <button id="btn-tydz-0" class="aktywny" onclick="ustawPrzesuniecieTygodnia(0, this)">
-                <span>Aktualny</span>
-                <small id="daty-tydz-0" class="zakres-dat">--.-- - --.--</small>
-            </button>
-            <button id="btn-tydz-1" onclick="ustawPrzesuniecieTygodnia(1, this)">
-                <span>Następny</span>
-                <small id="daty-tydz-1" class="zakres-dat">--.-- - --.--</small>
-            </button>
-            <button id="btn-tydz-2" onclick="ustawPrzesuniecieTygodnia(2, this)">
-                <span>Za 2 tyg.</span>
-                <small id="daty-tydz-2" class="zakres-dat">--.-- - --.--</small>
-            </button>
+            <div class="kontrolki">
+                <button id="btn-tydz-0" class="aktywny" onclick="ustawPrzesuniecieTygodnia(0, this)">
+                    <span>Aktualny</span>
+                    <small id="daty-tydz-0" class="zakres-dat">--.-- - --.--</small>
+                </button>
+                <button id="btn-tydz-1" onclick="ustawPrzesuniecieTygodnia(1, this)">
+                    <span>Następny</span>
+                    <small id="daty-tydz-1" class="zakres-dat">--.-- - --.--</small>
+                </button>
+                <button id="btn-tydz-2" onclick="ustawPrzesuniecieTygodnia(2, this)">
+                    <span>Za 2 tyg.</span>
+                    <small id="daty-tydz-2" class="zakres-dat">--.-- - --.--</small>
+                </button>
+            </div>
         </div>
 
 
@@ -65,10 +67,18 @@
     <!-- EKRAN 3: Pusta zakładka -->
     <div id="ekran-trzeci" class="ekran">
         <header>
-            <h1>Zakładka 3</h1>
+            <h1>Inne</h1>
         </header>
-        <p style="color: #64748b;">67 i do pieca</p>
+
+        <div class="karta" style="text-align: center; padding: 20px;">
+            <p style="margin-bottom: 12px; color: #475569;">Przypomnienia o imprezach i urodzinach:</p>
+            <button id="btn-powiadomienia" onclick="wlaczPowiadomieniaRecznie()" style="background: #2563eb; color: #fff; border: none; padding: 12px 18px; width: 100%;">
+                🔔 Włącz powiadomienia na tym telefonie
+            </button>
+            <p id="status-powiadomien" style="margin-top: 10px; font-size: 0.85rem; color: #64748b;"></p>
+        </div>
     </div>
+
 
     <!-- DOLNY PASEK NAWIGACJI -->
     <nav class="dolny-pasek">

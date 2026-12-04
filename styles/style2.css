@@ -98,6 +98,13 @@
     color: #1d4ed8;
     font-weight: 800;
 }
+/* Urodziny -> TĘCZOWY KAFELEK */
+.dzien-komorka.urodziny {
+    background: linear-gradient(135deg, #fecaca 0%, #fde68a 25%, #bbf7d0 50%, #bfdbfe 75%, #e9d5ff 100%);
+    color: #1e293b;
+    font-weight: 800;
+    border: 1px solid #f472b6;
+}
 
 /* Lista wydarzeń pod kalendarzem */
 .kalendarz-legenda {

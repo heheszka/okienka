@@ -1,4 +1,4 @@
-const NAZWA_CACHE = "okienka-v11";
+const NAZWA_CACHE = "okienka-v12";
 
 const plikiDoZapisu = new Array(
     "./",
@@ -12,6 +12,10 @@ const plikiDoZapisu = new Array(
     "manifest.json",
     "images/ikona-192.png",
     "images/ikona-512.png",
+    "images/loga_uczelni/logo-agh.png",
+    "images/loga_uczelni/logo-pk.png",
+    "images/loga_uczelni/logo-uek.png",
+    "images/loga_uczelni/logo-uj.png",
     "plany-z-uczelni.json",
     "dodatkowe.js"
 );
