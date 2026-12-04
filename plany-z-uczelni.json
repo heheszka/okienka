@@ -474,8 +474,8 @@
       "start": "15:00",
       "koniec": "16:30",
       "przedmiot": "Matematyka",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-03",
@@ -483,8 +483,8 @@
       "start": "16:45",
       "koniec": "18:15",
       "przedmiot": "Rachunkowość",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-03",
@@ -492,8 +492,8 @@
       "start": "18:30",
       "koniec": "20:00",
       "przedmiot": "Mikroekonomia",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-04",
@@ -978,8 +978,8 @@
       "start": "09:45",
       "koniec": "11:15",
       "przedmiot": "Finanse",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "odwołane",
+      "sala": ""
     },
     {
       "data": "2026-12-04",
@@ -1131,6 +1131,15 @@
       "start": "16:45",
       "koniec": "18:15",
       "przedmiot": "Rachunkowość",
+      "kategoria": "wykład zdalny",
+      "sala": "Online"
+    },
+    {
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "18:30",
+      "koniec": "20:00",
+      "przedmiot": "Finanse",
       "kategoria": "wykład zdalny",
       "sala": "Online"
     },
@@ -1478,42 +1487,6 @@
     }
   ],
   "Kuba": [
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-03",
-      "dzien": 4,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "D-5, s. 1"
-    },
-    {
-      "przedmiot": "Podstawy telekomunikacji",
-      "kategoria": "wykład",
-      "data": "2026-12-03",
-      "dzien": 4,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "wykład",
-      "data": "2026-12-03",
-      "dzien": 4,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "B-7, s. 1.9"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-03",
-      "dzien": 4,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "D-6, s. 201"
-    },
     {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
@@ -2201,15 +2174,6 @@
   ],
   "Wojtek": [
     {
-      "przedmiot": "Wprowadzenie do automatyki i robotyki",
-      "kategoria": "wykład",
-      "data": "2026-12-03",
-      "dzien": 4,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "B-1, s. 121"
-    },
-    {
       "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
       "kategoria": "wykład",
       "data": "2026-12-04",
@@ -2525,15 +2489,6 @@
       "sala": "D-10, s. 105"
     },
     {
-      "przedmiot": "Wstęp do informatyki",
-      "kategoria": "laboratorium",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-3, s. 112"
-    },
-    {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
       "data": "2026-12-22",
@@ -2547,9 +2502,9 @@
       "kategoria": "wykład",
       "data": "2026-12-22",
       "dzien": 2,
-      "start": "16:45",
-      "koniec": "18:15",
-      "sala": "H-B1B2, s. H24"
+      "start": "18:30",
+      "koniec": "20:00",
+      "sala": "B-1, s. on-line"
     },
     {
       "przedmiot": "Analiza matematyczna",
@@ -2919,6 +2874,15 @@
       "start": "17:45",
       "koniec": "19:15",
       "sala": "D-10, s. 105"
+    },
+    {
+      "przedmiot": "Wstęp do informatyki",
+      "kategoria": "laboratorium",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 112"
     },
     {
       "przedmiot": "Wstęp do informatyki",
