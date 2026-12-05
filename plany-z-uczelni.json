@@ -2174,33 +2174,6 @@
   ],
   "Wojtek": [
     {
-      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
-      "kategoria": "wykład",
-      "data": "2026-12-04",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "B-2, s. 123"
-    },
-    {
-      "przedmiot": "Algebra liniowa",
-      "kategoria": "wykład",
-      "data": "2026-12-04",
-      "dzien": 5,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "H-B1B2, s. H24"
-    },
-    {
-      "przedmiot": "Algebra liniowa",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-04",
-      "dzien": 5,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-7, s. 4.16"
-    },
-    {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
       "data": "2026-12-07",
