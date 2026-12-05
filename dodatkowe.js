@@ -66,6 +66,16 @@ const dodatkoweZajecia = {
             kategoria: "inne",
             tydzien: "wszystkie"
         }
+    ],
+    "Lena": [
+        {
+            dzien: 3,
+            start: "18:30",
+            koniec: "20:00",
+            przedmiot: "Współczesny",
+            kategoria: "inne",
+            tydzien: "wszystkie"
+        }
     ]
 
 };
