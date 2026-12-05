@@ -1,4 +1,4 @@
-const NAZWA_CACHE = "okienka-v14";
+const NAZWA_CACHE = "okienka-v15";
 
 const plikiDoZapisu = new Array(
     "./",
@@ -17,7 +17,17 @@ const plikiDoZapisu = new Array(
     "images/loga_uczelni/logo-uek.png",
     "images/loga_uczelni/logo-uj.png",
     "plany-z-uczelni.json",
-    "dodatkowe.js"
+    "dodatkowe.js",
+    "images/pfp/nina.jpg",
+    "images/pfp/ola.jpg",
+    "images/pfp/kuba.jpg",
+    "images/pfp/wojtek.jpg",
+    "images/pfp/natala.jpg",
+    "images/pfp/szymon.jpg",
+    "images/pfp/lena.jpg",
+    "images/pfp/klara.jpg",
+    "images/pfp/jagoda.jpg",
+    "images/pfp/magda.jpg",
 );
 
 self.addEventListener("install", event => {

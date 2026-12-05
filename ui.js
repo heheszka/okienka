@@ -33,6 +33,19 @@ const koloryKategorii = {
     "domyslny": "kat-inne"
 };
 
+const zdjeciaProfilowe = {
+    "Nina": "images/pfp/nina.jpg",
+    "Ola": "images/pfp/ola.jpg",
+    "Kuba": "images/pfp/kuba.jpg",
+    "Wojtek": "images/pfp/wojtek.jpg",
+    "Natala": "images/pfp/natala.jpg",
+    "Szymon": "images/pfp/szymon.jpg",
+    "Lena": "images/pfp/lena.jpg",
+    "Klara": "images/pfp/klara.jpg",
+    "Jagoda": "images/pfp/jagoda.jpg",
+    "Magda": "images/pfp/magda.jpg",
+};
+
 function pobierzKlaseKategorii(kategoria) {
     if (!kategoria) return koloryKategorii.domyslny;
     const klucz = kategoria.toLowerCase().trim();
@@ -140,12 +153,20 @@ function odswiezEkran() {
         const sciezkaLogo = logaUczelni[osoba.uczelnia.toLowerCase()];
         const imgLogo = sciezkaLogo ? `<img src="${sciezkaLogo}" alt="${osoba.uczelnia}" class="logo-uczelni">` : "";
 
+        const sciezkaAvatar = zdjeciaProfilowe[osoba.imie];
+        const htmlAvatar = sciezkaAvatar
+            ? `<img src="${sciezkaAvatar}" alt="${osoba.imie}" class="avatar-profilowy">`
+            : `<div class="avatar-zastepczy">${osoba.imie.charAt(0)}</div>`;
+
         karta.innerHTML = `
         <div class="karta-glowna">
-            <div class="karta-lewa">
-                <div class="imie">${osoba.imie}</div>
-                <div class="status">${osoba.etykieta}</div>
-                <div class="szczegoly">${osoba.szczegoly}</div>
+            <div class="karta-lewa-sekcja">
+                ${htmlAvatar}
+                <div class="karta-teksty">
+                    <div class="imie">${osoba.imie}</div>
+                    <div class="status">${osoba.etykieta}</div>
+                    <div class="szczegoly">${osoba.szczegoly}</div>
+                </div>
             </div>
             <div class="karta-prawa">
                 <span class="kierunek">${osoba.kierunek}</span>
