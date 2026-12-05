@@ -1,7 +1,6 @@
 // Konfiguracja świąt i imprez (miesiąc 1-12, dzień 1-31)
 const wydarzenia = new Array(
     // --- NASZE IMPREZY 2026 ---
-    { miesiac: 12, dzien: 4, nazwa: "Heated Rivalry Party", typ: "impreza" },
     { miesiac: 12, dzien: 31, nazwa: "Szonwester", typ: "impreza" },
 
     // --- ŚWIĘTA STAŁE ---

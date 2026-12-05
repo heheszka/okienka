@@ -75,10 +75,19 @@ function generujHtmlPelnegoPlanu(zajecia) {
     let html = "";
     const kolejnoscDni = new Array(1, 2, 3, 4, 5, 6, 0);
 
+    // Numer dzisiejszego dnia w układzie Pn = 1 ... Nd = 7
+    const dzisNumerTyg = new Date().getDay() || 7;
+
     const ponStr = `${pon.getFullYear()}-${String(pon.getMonth() + 1).padStart(2, "0")}-${String(pon.getDate()).padStart(2, "0")}`;
     const ndStr = `${nd.getFullYear()}-${String(nd.getMonth() + 1).padStart(2, "0")}-${String(nd.getDate()).padStart(2, "0")}`;
 
     kolejnoscDni.forEach(dzien => {
+        // W zakładce "Aktualny" (0) pomijamy dni wcześniejsze niż dzisiaj
+        const numerDnia = dzien || 7; // zamieniamy niedzielę (0) na 7
+        if (przesuniecieTygodnia === 0 && numerDnia < dzisNumerTyg) {
+            return;
+        }
+
         const zajeciaDnia = zajecia
             .filter(z => z.dzien === dzien)
             .filter(z => {
@@ -103,7 +112,7 @@ function generujHtmlPelnegoPlanu(zajecia) {
         }
     });
 
-    return html || "<div style='color:#64748b'>Brak zajęć w tym tygodniu</div>";
+    return html || "<div style='color:#64748b'>Brak zajęć do końca tygodnia</div>";
 }
 
 function odswiezEkran() {

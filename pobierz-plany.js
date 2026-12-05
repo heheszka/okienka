@@ -4,7 +4,10 @@ const fs = require("fs");
 const zrodlaPlanow = {
     "Ola": "https://" + "a2c" + ".uek.krakow.pl/api/calendar?url=https%3A%2F%2Fplanzajec.uek.krakow.pl%2Findex.php%3Ftyp%3DG%26id%3D188531%26okres%3D3&lektoraty=1",
     "Kuba": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=155135&key=ev9nAaXbXSEYWM6xYp4E",
-    "Wojtek": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=153671&key=TzSaxGKDmWhGp6jk8LLc"
+    "Wojtek": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=153671&key=TzSaxGKDmWhGp6jk8LLc",
+    "Szymon": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=155120&key=XTQnJudCdCXc76M46A6g",
+    "Lena": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=142992&key=QCLq4X4SE9pHTpCtypYq",
+    "Natala": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=143800&key=UqUjx7ttZyDEqY2VxVXa"
 };
 
 async function start() {
@@ -130,9 +133,10 @@ function parsujNazweIKategorie(surowa) {
 
         if (skrot === "W" || skrot === "WYK") kat = "wykład";
         else if (skrot === "CWA" || skrot === "CW" || skrot === "ĆW" || skrot === "ĆWA") kat = "ćwiczenia";
-        else if (skrot === "CWL" || skrot === "L" || skrot === "LAB" || skrot === "CWP") kat = "laboratorium";
-        else if (skrot === "K" || skrot === "KON") kat = "konwersatorium";
-        else if (skrot === "LEK" || skrot === "JO") kat = "lektorat";
+        else if (skrot === "CWP" || skrot === "ĆWP") kat = "ćwiczenia projektowe";
+        else if (skrot === "CWL" || skrot === "L" || skrot === "LAB") kat = "laboratorium";
+        else if (skrot === "K" || skrot === "KON" || skrot === "KONW") kat = "konwersatorium";
+        else if (skrot === "LEK" || skrot === "LEKT" || skrot === "JO") kat = "lektorat";
         else if (skrot === "WF") kat = "WF";
         else if (skrot === "EGZ") kat = "egzamin";
 
