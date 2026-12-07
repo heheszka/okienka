@@ -1,23 +1,25 @@
-const NAZWA_CACHE = "okienka-v15";
+const NAZWA_CACHE = "okienka-v16";
 
 const plikiDoZapisu = new Array(
     "./",
     "index.html",
     "styles/style1.css",
     "styles/style2.css",
+    "styles/style3.css",
     "plany.js",
     "app.js",
     "ui.js",
     "odliczanie.js",
+    "moj-dzien.js",
     "manifest.json",
+    "plany-z-uczelni.json",
+    "dodatkowe.js",
     "images/ikona-192.png",
     "images/ikona-512.png",
     "images/loga_uczelni/logo-agh.png",
     "images/loga_uczelni/logo-pk.png",
     "images/loga_uczelni/logo-uek.png",
     "images/loga_uczelni/logo-uj.png",
-    "plany-z-uczelni.json",
-    "dodatkowe.js",
     "images/pfp/nina.jpg",
     "images/pfp/ola.jpg",
     "images/pfp/kuba.jpg",

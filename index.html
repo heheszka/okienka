@@ -7,6 +7,7 @@
     <link rel="manifest" href="manifest.json">
     <link rel="stylesheet" href="styles/style1.css">
     <link rel="stylesheet" href="styles/style2.css">
+    <link rel="stylesheet" href="styles/style3.css">
     <meta name="theme-color" content="#f1f5f9">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <link rel="apple-touch-icon" href="images/ikona-512.png">
@@ -40,7 +41,7 @@
         <div id="lista-znajomych" class="lista"></div>
     </div>
 
-    <!-- EKRAN 2: Plan / Odliczanie i Kalendarz -->
+    <!-- EKRAN 2: Kalendarz -->
     <div id="ekran-drugi" class="ekran">
         <header>
             <h1>Kiedy kolejne chlanie?</h1>
@@ -62,9 +63,22 @@
         </div>
     </div>
 
+    <!-- EKRAN 3: Mój dzień -->
+    <div id="ekran-moj-dzien" class="ekran">
+        <div class="gorny-pasek">
+            <header>
+                <h1>Mój plan dziś</h1>
+                <select id="wybor-mojego-planu" class="select-osoby" onchange="zmienMojaOsobe(this.value)"></select>
+            </header>
+            <div id="os-naglowek-dnia" class="os-naglowek-dnia">PON. 7 GRUDNIA</div>
+        </div>
 
+        <div class="os-czasu-karta">
+            <div id="os-czasu-kontener" class="os-czasu-kontener"></div>
+        </div>
+    </div>
 
-    <!-- EKRAN 3: Pusta zakładka -->
+    <!-- EKRAN 4: Inne -->
     <div id="ekran-trzeci" class="ekran">
         <header>
             <h1>Inne</h1>
@@ -83,12 +97,16 @@
     <!-- DOLNY PASEK NAWIGACJI -->
     <nav class="dolny-pasek">
         <button class="nav-btn aktywny" onclick="zmienEkran('ekran-okienka', this)">
-            <span class="nav-ikona">🕒</span>
+            <span class="nav-ikona">👥</span>
             <span>Okienka</span>
         </button>
         <button class="nav-btn" onclick="zmienEkran('ekran-drugi', this)">
             <span class="nav-ikona">📅</span>
-            <span>Plan</span>
+            <span>Kalendarz</span>
+        </button>
+        <button class="nav-btn" onclick="zmienEkran('ekran-moj-dzien', this)">
+            <span class="nav-ikona">🕒</span>
+            <span>Mój dzień</span>
         </button>
         <button class="nav-btn" onclick="zmienEkran('ekran-trzeci', this)">
             <span class="nav-ikona">⚙️</span>
@@ -101,6 +119,7 @@
     <script src="dodatkowe.js"></script>
     <script src="ui.js"></script>
     <script src="odliczanie.js"></script>
+    <script src="moj-dzien.js"></script>
     <script>
         if ("serviceWorker" in navigator) {
         navigator.serviceWorker.register("sw.js");

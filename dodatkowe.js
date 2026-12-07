@@ -15,7 +15,7 @@ const dodatkoweZajecia = {
             start: "17:00",
             koniec: "18:30",
             przedmiot: "AZS Szermierka",
-            kategoria: "inne",
+            kategoria: "WF",
             tydzien: "wszystkie"
         },
         {

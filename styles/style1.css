@@ -260,6 +260,25 @@ button.aktywny {
 .kat-inne { border-left-color: #94a3b8; background: #f8fafc; }
 .kat-inne .tag-kategoria { background: #e2e8f0; color: #475569; }
 
+/* Konwersatorium -> RÓŻOWE */
+.kat-konwersatorium {
+    border-left-color: #ec4899;
+    background: #fdf2f8;
+}
+.kat-konwersatorium .tag-kategoria {
+    background: #fce7f3;
+    color: #be185d;
+}
+
+/* WF -> ZIELONE */
+.kat-wf {
+    border-left-color: #10b981;
+    background: #ecfdf5;
+}
+.kat-wf .tag-kategoria {
+    background: #d1fae5;
+    color: #047857;
+}
 
 /* nawigacje */
 body {

@@ -19,7 +19,6 @@ const logaUczelni = {
 
 const nazwyDni = ["Niedziela", "Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota"];
 
-// Słownik mapujący nazwy kategorii na klasy CSS
 const koloryKategorii = {
     "ćwiczenia": "kat-cwiczenia",
     "ćwiczenia projektowe": "kat-cwiczenia",
@@ -27,8 +26,9 @@ const koloryKategorii = {
     "wykład": "kat-wyklad",
     "wykład zdalny": "kat-wyklad-zdalny",
     "laboratorium": "kat-laboratorium",
-    "konwersatorium": "kat-laboratorium",
+    "konwersatorium": "kat-konwersatorium",
     "lektorat": "kat-lektorat",
+    "wf": "kat-wf",
     "odwołane": "kat-odwolane",
     "domyslny": "kat-inne"
 };
@@ -230,6 +230,7 @@ async function wczytajPlanyZUczelni() {
                 }
             });
             odswiezEkran();
+            if (typeof odswiezMojDzien === "function") odswiezMojDzien();
         }
     } catch (e) {
         console.log("Używam sztywnych planów z plany.js");
