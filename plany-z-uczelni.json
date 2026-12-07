@@ -555,8 +555,8 @@
       "start": "08:00",
       "koniec": "09:30",
       "przedmiot": "Podstawy prawa",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-06",
@@ -564,8 +564,8 @@
       "start": "09:45",
       "koniec": "11:15",
       "przedmiot": "Finanse",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-06",
@@ -573,8 +573,8 @@
       "start": "11:30",
       "koniec": "13:00",
       "przedmiot": "Podstawy ekonomii środowiska",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-10",
