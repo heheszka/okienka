@@ -1488,33 +1488,6 @@
   ],
   "Kuba": [
     {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "wykład",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 1.09"
-    },
-    {
-      "przedmiot": "Podstawy informatyki",
-      "kategoria": "laboratorium",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "D-6, s. 302"
-    },
-    {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
       "data": "2026-12-08",
@@ -2173,33 +2146,6 @@
     }
   ],
   "Wojtek": [
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "B-7, s. 2.1"
-    },
-    {
-      "przedmiot": "Fizyka 1",
-      "kategoria": "wykład",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "16:45",
-      "koniec": "17:30",
-      "sala": "D-10, s. 105"
-    },
-    {
-      "przedmiot": "Fizyka 1",
-      "kategoria": "wykład",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "17:45",
-      "koniec": "18:30",
-      "sala": "D-10, s. 105"
-    },
     {
       "przedmiot": "Wstęp do informatyki",
       "kategoria": "laboratorium",
@@ -2878,42 +2824,6 @@
   ],
   "Szymon": [
     {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "wykład",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Podstawy informatyki",
-      "kategoria": "laboratorium",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "D-6, s. 302"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 1.09"
-    },
-    {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "laboratorium",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "B-9, s. 111"
-    },
-    {
       "przedmiot": "Architektura komputerów i systemy operacyjne",
       "kategoria": "wykład",
       "data": "2026-12-09",
@@ -3555,33 +3465,6 @@
   ],
   "Lena": [
     {
-      "przedmiot": "Wychowanie fizyczne 3",
-      "kategoria": "WF",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "11:00",
-      "koniec": "12:30",
-      "sala": "U-13, s. Hala"
-    },
-    {
-      "przedmiot": "Laboratorium fizyczne 2",
-      "kategoria": "laboratorium",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "15:30",
-      "sala": "D-10, s. 304"
-    },
-    {
-      "przedmiot": "Statystyka matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "18:30",
-      "koniec": "20:00",
-      "sala": "D-10, s. 104"
-    },
-    {
       "przedmiot": "Matematyka 3",
       "kategoria": "ćwiczenia",
       "data": "2026-12-08",
@@ -4069,33 +3952,6 @@
     }
   ],
   "Natala": [
-    {
-      "przedmiot": "Probabilistyka",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-7, s. 3.16"
-    },
-    {
-      "przedmiot": "Probabilistyka",
-      "kategoria": "wykład",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 4.11"
-    },
-    {
-      "przedmiot": "Interfejs użytkownika w projektowaniu stron internetowych",
-      "kategoria": "wykład",
-      "data": "2026-12-07",
-      "dzien": 1,
-      "start": "16:45",
-      "koniec": "18:15",
-      "sala": "C-7, s. 1.13"
-    },
     {
       "przedmiot": "Język francuski 2/3",
       "kategoria": "lektorat",
