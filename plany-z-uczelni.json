@@ -1497,51 +1497,6 @@
   ],
   "Kuba": [
     {
-      "przedmiot": "Architektura komputerów i systemy operacyjne",
-      "kategoria": "wykład",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Podstawy informatyki",
-      "kategoria": "wykład",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "laboratorium",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "B-9, s. 111"
-    },
-    {
-      "przedmiot": "Podstawy telekomunikacji",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "13:15",
-      "koniec": "14:00",
-      "sala": "B-9, s. 011"
-    },
-    {
-      "przedmiot": "Architektura komputerów i systemy operacyjne",
-      "kategoria": "laboratorium",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "B-9, s. 102"
-    },
-    {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "wykład",
       "data": "2026-12-10",
@@ -2137,33 +2092,6 @@
     }
   ],
   "Wojtek": [
-    {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "09:30",
-      "koniec": "11:00",
-      "sala": "U-13, s. Hala"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "B-1, s. 121"
-    },
-    {
-      "przedmiot": "Fizyka 1",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "D-10, s. 1"
-    },
     {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "wykład",
@@ -2787,51 +2715,6 @@
     }
   ],
   "Szymon": [
-    {
-      "przedmiot": "Architektura komputerów i systemy operacyjne",
-      "kategoria": "wykład",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Podstawy informatyki",
-      "kategoria": "wykład",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Podstawy telekomunikacji",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "11:30",
-      "koniec": "12:15",
-      "sala": "B-9, s. 011"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 1.09"
-    },
-    {
-      "przedmiot": "Architektura komputerów i systemy operacyjne",
-      "kategoria": "laboratorium",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "B-9, s. 102"
-    },
     {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "wykład",
@@ -3898,24 +3781,6 @@
     }
   ],
   "Natala": [
-    {
-      "przedmiot": "Społeczeństwo sieci",
-      "kategoria": "wykład",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "C-7, s. 1.13"
-    },
-    {
-      "przedmiot": "Bazy danych",
-      "kategoria": "laboratorium",
-      "data": "2026-12-09",
-      "dzien": 3,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "C-7, s. 4.13"
-    },
     {
       "przedmiot": "Interfejs użytkownika w projektowaniu stron internetowych",
       "kategoria": "ćwiczenia projektowe",
