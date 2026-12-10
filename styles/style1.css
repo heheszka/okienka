@@ -279,6 +279,54 @@ button.aktywny {
     background: #d1fae5;
     color: #047857;
 }
+.karta-glowna {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.karta-tresc {
+    min-width: 0;
+    flex: 1;
+}
+
+.karta-gora {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 4px;
+}
+
+.karta-gora .kierunek {
+    text-align: right;
+}
+
+.karta-dol {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.karta-teksty {
+    min-width: 0;
+    flex: 1;
+}
+
+.karta-glowna .avatar-profilowy,
+.karta-glowna .avatar-zastepczy {
+    align-self: center;
+    margin: 0;
+}
+
+.karta-tresc .status {
+    margin-bottom: 2px;
+}
+
+.karta-tresc .szczegoly {
+    margin-bottom: 0;
+}
 
 /* nawigacje */
 body {
@@ -332,33 +380,12 @@ body {
     font-size: 1.2rem;
 }
 
-.karta-glowna {
-    display: flex;
-    justify-content: space-between;
-    align-items: stretch;
-    gap: 10px;
-}
-
-.karta-prawa {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    justify-content: space-between;
-    flex-shrink: 0;
-}
-
 .logo-uczelni {
     height: 30px;
     width: auto;
     max-width: 65px;
     object-fit: contain;
     margin-top: 6px;
-}
-
-.karta-lewa-sekcja {
-    display: flex;
-    align-items: center;
-    gap: 12px;
 }
 
 .avatar-profilowy,

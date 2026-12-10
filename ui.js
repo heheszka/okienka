@@ -160,17 +160,19 @@ function odswiezEkran() {
 
         karta.innerHTML = `
         <div class="karta-glowna">
-            <div class="karta-lewa-sekcja">
-                ${htmlAvatar}
-                <div class="karta-teksty">
-                    <div class="imie">${osoba.imie}</div>
-                    <div class="status">${osoba.etykieta}</div>
-                    <div class="szczegoly">${osoba.szczegoly}</div>
+            ${htmlAvatar}
+            <div class="karta-tresc">
+                <div class="karta-gora">
+                    <span class="imie">${osoba.imie}</span>
+                    <span class="kierunek">${osoba.kierunek}</span>
                 </div>
-            </div>
-            <div class="karta-prawa">
-                <span class="kierunek">${osoba.kierunek}</span>
-                ${imgLogo}
+                <div class="karta-dol">
+                    <div class="karta-teksty">
+                        <div class="status">${osoba.etykieta}</div>
+                        <div class="szczegoly">${osoba.szczegoly}</div>
+                    </div>
+                    ${imgLogo}
+                </div>
             </div>
         </div>
         <div class="pelny-plan">
