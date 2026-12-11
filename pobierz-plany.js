@@ -7,7 +7,9 @@ const zrodlaPlanow = {
     "Wojtek": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=153671&key=TzSaxGKDmWhGp6jk8LLc",
     "Szymon": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=155120&key=XTQnJudCdCXc76M46A6g",
     "Lena": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=142992&key=QCLq4X4SE9pHTpCtypYq",
-    "Natala": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=143800&key=UqUjx7ttZyDEqY2VxVXa"
+    "Natala": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=143800&key=UqUjx7ttZyDEqY2VxVXa",
+    "Klara": "https://" + "apps" + ".usos.uj.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=364989&key=QyVnB3cpEwSdJNMtxFCV"
+
 };
 
 async function start() {
@@ -26,7 +28,7 @@ async function start() {
 
             if (res.ok) {
                 const tekst = await res.text();
-                const zajecia = parsujIcs(tekst);
+                const zajecia = parsujIcs(tekst, imie);
                 if (zajecia.length > 0) {
                     wynikKoncowy[imie] = zajecia;
                     console.log(`Sukces! Pobrano ${zajecia.length} zajęć dla: ${imie}`);
@@ -42,7 +44,7 @@ async function start() {
     fs.writeFileSync("plany-z-uczelni.json", JSON.stringify(wynikKoncowy, null, 2));
 }
 
-function parsujIcs(tekst) {
+function parsujIcs(tekst, imie = "") {
     const czystyTekst = tekst.replace(/\r?\n[ \t]/g, "");
     const linie = czystyTekst.split(/\r?\n/);
     const wynik = new Array();
@@ -57,6 +59,11 @@ function parsujIcs(tekst) {
                     aktualne.sala = aktualne.salaZOpisu;
                 }
                 delete aktualne.salaZOpisu;
+
+                if (imie === "Klara" && aktualne.przedmiot && aktualne.przedmiot.toLowerCase() === "kurs językowy") {
+                    aktualne.przedmiot = "Niemiecki";
+                }
+
                 wynik.push(aktualne);
             }
             aktualne = null;
@@ -73,12 +80,15 @@ function parsujIcs(tekst) {
                 aktualne.przedmiot = przetworzone.przedmiot;
                 aktualne.kategoria = przetworzone.kategoria;
             } else if (linia.startsWith("DESCRIPTION")) {
-                const opis = linia.split(":").slice(1).join(":");
+                const opis = linia.split(":").slice(1).join(":").replace(/\\,/g, ",");
                 const dopasowanieSali = opis.match(/Sala:\s*([^\n\\]+)\\n([^\n\\]+)/i);
                 if (dopasowanieSali) {
                     const numerSali = dopasowanieSali.at(1).trim();
-                    const budynek = dopasowanieSali.at(2).trim();
-                    aktualne.salaZOpisu = `${budynek}, s. ${numerSali}`;
+                    const budynek = dopasowanieSali.at(2).trim()
+                        .replace(/^III\s+Kampus[,\s-]+budynek\s+/i, "");
+                    aktualne.salaZOpisu = (numerSali.toLowerCase().includes("zdaln") || budynek.toLowerCase() === "online")
+                        ? "Online"
+                        : `${budynek}, s. ${numerSali}`;
                 }
             } else if (linia.startsWith("LOCATION")) {
                 let sala = linia.split(":").slice(1).join(":").replace(/\\,/g, ",").trim();
@@ -136,7 +146,7 @@ function parsujNazweIKategorie(surowa) {
         else if (skrot === "CWP" || skrot === "ĆWP") kat = "ćwiczenia projektowe";
         else if (skrot === "CWL" || skrot === "L" || skrot === "LAB") kat = "laboratorium";
         else if (skrot === "K" || skrot === "KON" || skrot === "KONW") kat = "konwersatorium";
-        else if (skrot === "LEK" || skrot === "LEKT" || skrot === "JO") kat = "lektorat";
+        else if (skrot === "LEK" || skrot === "LEKT" || skrot === "JO" || skrot === "KRS") kat = "lektorat";
         else if (skrot === "WF") kat = "WF";
         else if (skrot === "EGZ") kat = "egzamin";
 

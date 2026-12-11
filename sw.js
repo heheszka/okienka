@@ -1,4 +1,4 @@
-const NAZWA_CACHE = "okienka-v18";
+const NAZWA_CACHE = "okienka-v19";
 
 const plikiDoZapisu = new Array(
     "./",

@@ -582,8 +582,8 @@
       "start": "15:00",
       "koniec": "16:30",
       "przedmiot": "Matematyka",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-10",
@@ -591,8 +591,8 @@
       "start": "16:45",
       "koniec": "18:15",
       "przedmiot": "Rachunkowość",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-10",
@@ -600,8 +600,8 @@
       "start": "18:30",
       "koniec": "20:00",
       "przedmiot": "Mikroekonomia",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-12",
@@ -1497,42 +1497,6 @@
   ],
   "Kuba": [
     {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "D-5, s. 1"
-    },
-    {
-      "przedmiot": "Podstawy telekomunikacji",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "B-7, s. 1.9"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "D-6, s. 201"
-    },
-    {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
       "data": "2026-12-14",
@@ -2092,24 +2056,6 @@
     }
   ],
   "Wojtek": [
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "B-1, s. 121"
-    },
-    {
-      "przedmiot": "Wprowadzenie do automatyki i robotyki",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "B-1, s. 121"
-    },
     {
       "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
       "kategoria": "wykład",
@@ -2716,51 +2662,6 @@
   ],
   "Szymon": [
     {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "D-5, s. 1"
-    },
-    {
-      "przedmiot": "Podstawy telekomunikacji",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "B-7, s. 1.9"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "B-9, s. 012"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "D-6, s. 201"
-    },
-    {
       "przedmiot": "Wychowanie fizyczne 1",
       "kategoria": "WF",
       "data": "2026-12-11",
@@ -3312,15 +3213,6 @@
   ],
   "Lena": [
     {
-      "przedmiot": "Python",
-      "kategoria": "ćwiczenia projektowe",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "10:30",
-      "koniec": "12:45",
-      "sala": "D-10, s. 30b"
-    },
-    {
       "przedmiot": "Statystyka matematyczna",
       "kategoria": "ćwiczenia",
       "data": "2026-12-11",
@@ -3782,15 +3674,6 @@
   ],
   "Natala": [
     {
-      "przedmiot": "Interfejs użytkownika w projektowaniu stron internetowych",
-      "kategoria": "ćwiczenia projektowe",
-      "data": "2026-12-10",
-      "dzien": 4,
-      "start": "18:30",
-      "koniec": "20:00",
-      "sala": "C-7, s. 3.12"
-    },
-    {
       "przedmiot": "Współczesne technologie sztucznej inteligencji 1",
       "kategoria": "laboratorium",
       "data": "2026-12-11",
@@ -4437,6 +4320,539 @@
       "start": "15:00",
       "koniec": "16:30",
       "sala": "C-7, s. 4.13"
+    }
+  ],
+  "Klara": [
+    {
+      "przedmiot": "Technologie informacyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.318"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Socjologia organizacji - wprowadzenie",
+      "kategoria": "konwersatorium",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 1.119"
+    },
+    {
+      "przedmiot": "Podstawy zarządzania przedsiębiorstwem",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy psychologii",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Podstawy zarządzania przedsiębiorstwem",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.307"
+    },
+    {
+      "przedmiot": "Historia gospodarcza",
+      "kategoria": "wykład",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "15:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy prawa gospodarczego",
+      "kategoria": "wykład",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Technologie informacyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.318"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Socjologia organizacji - wprowadzenie",
+      "kategoria": "konwersatorium",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 1.119"
+    },
+    {
+      "przedmiot": "Historia gospodarcza",
+      "kategoria": "wykład",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "15:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy prawa gospodarczego",
+      "kategoria": "wykład",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy psychologii",
+      "kategoria": "wykład",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.310"
+    },
+    {
+      "przedmiot": "Technologie informacyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.318"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "WZiKS, s. 0.307"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Socjologia organizacji - wprowadzenie",
+      "kategoria": "konwersatorium",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 1.119"
+    },
+    {
+      "przedmiot": "Podstawy zarządzania przedsiębiorstwem",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy psychologii",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy zarządzania przedsiębiorstwem",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "WZiKS, s. 0.307"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Podstawy zarządzania przedsiębiorstwem",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.307"
+    },
+    {
+      "przedmiot": "Historia gospodarcza",
+      "kategoria": "wykład",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "15:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy prawa gospodarczego",
+      "kategoria": "wykład",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Technologie informacyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.318"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Socjologia organizacji - wprowadzenie",
+      "kategoria": "konwersatorium",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Podstawy zarządzania przedsiębiorstwem",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy psychologii",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Historia gospodarcza",
+      "kategoria": "wykład",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "15:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Historia gospodarcza",
+      "kategoria": "wykład",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "15:45",
+      "koniec": "18:00",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Podstawy prawa gospodarczego",
+      "kategoria": "wykład",
+      "data": "2027-01-22",
+      "dzien": 5,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Technologie informacyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.318"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
+    },
+    {
+      "przedmiot": "Socjologia organizacji - wprowadzenie",
+      "kategoria": "konwersatorium",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Mikroekonomia",
+      "kategoria": "wykład",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Podstawy zarządzania przedsiębiorstwem",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "WZiKS, s. 0.104"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Matematyka zaawansowana",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "WZiKS, s. 0.105"
+    },
+    {
+      "przedmiot": "Niemiecki",
+      "kategoria": "lektorat",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Online"
     }
   ]
 }
