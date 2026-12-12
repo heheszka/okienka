@@ -1493,6 +1493,547 @@
       "przedmiot": "Matematyka",
       "kategoria": "egzamin",
       "sala": "Paw.C  Nowa Aula, Paw.C sala D, Paw.C sala E, Paw.C sala F"
+    },
+    {
+      "przedmiot": "Wychowanie Fizyczne (Fitness)",
+      "kategoria": "WF",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Pawilon Sportowo-Dydaktyczny, s. S.HALA.SEK.C"
+    },
+    {
+      "przedmiot": "Wychowanie Fizyczne (Fitness)",
+      "kategoria": "WF",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Pawilon Sportowo-Dydaktyczny, s. S.HALA.SEK.C"
+    },
+    {
+      "przedmiot": "Wychowanie Fizyczne (Fitness)",
+      "kategoria": "WF",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Pawilon Sportowo-Dydaktyczny, s. S.HALA.SEK.C"
+    },
+    {
+      "przedmiot": "Wychowanie Fizyczne (Fitness)",
+      "kategoria": "WF",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Pawilon Sportowo-Dydaktyczny, s. S.HALA.SEK.C"
+    },
+    {
+      "przedmiot": "Wychowanie Fizyczne (Fitness)",
+      "kategoria": "WF",
+      "data": "2027-02-18",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Pawilon Sportowo-Dydaktyczny, s. S.HALA.SEK.C"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-02-23",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-02-24",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-02",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-03",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-09",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-10",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-16",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-17",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-23",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-24",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-03-31",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-06",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-07",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-13",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-14",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-20",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-21",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-27",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-04-28",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-05-04",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-05-05",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-05-11",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-05-12",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-05-18",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-05-19",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-05-26",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-01",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-02",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-08",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-09",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-15",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-16",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-22",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-23",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-29",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-06-30",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-06",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-07",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-13",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-14",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-20",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-21",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-27",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-07-28",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-03",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-04",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-10",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-11",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-17",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-18",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-24",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-25",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-08-31",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-01",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-07",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-08",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-14",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-15",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-21",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-22",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
+    },
+    {
+      "przedmiot": "Język niemiecki, poziom A2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-28",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30"
+    },
+    {
+      "przedmiot": "Język angielski branżowy, poziom B2 (1 semestr)",
+      "kategoria": "lektorat",
+      "data": "2027-09-29",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00"
     }
   ],
   "Kuba": [
@@ -2743,15 +3284,6 @@
       "sala": "D-6, s. 201"
     },
     {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "U-13, s. Hala"
-    },
-    {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
       "data": "2026-12-21",
@@ -2869,15 +3401,6 @@
       "sala": "B-9, s. 102"
     },
     {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2027-01-08",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "U-13, s. Hala"
-    },
-    {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
       "data": "2027-01-11",
@@ -2986,15 +3509,6 @@
       "sala": "B-9, s. 012"
     },
     {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2027-01-15",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "U-13, s. Hala"
-    },
-    {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
       "data": "2027-01-18",
@@ -3074,15 +3588,6 @@
       "start": "11:30",
       "koniec": "13:00",
       "sala": "B-7, s. 1.9"
-    },
-    {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2027-01-22",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "U-13, s. Hala"
     },
     {
       "przedmiot": "Wprowadzenie do sieci Internet",

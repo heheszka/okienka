@@ -2,7 +2,10 @@ const fs = require("fs");
 
 // Tutaj dopisujesz linki .ics znajomych (klucz = dokładnie takie samo imię jak w plany.js)
 const zrodlaPlanow = {
-    "Ola": "https://" + "a2c" + ".uek.krakow.pl/api/calendar?url=https%3A%2F%2Fplanzajec.uek.krakow.pl%2Findex.php%3Ftyp%3DG%26id%3D188531%26okres%3D3&lektoraty=1",
+    "Ola": [
+        "https://" + "a2c" + ".uek.krakow.pl/api/calendar?url=https%3A%2F%2Fplanzajec.uek.krakow.pl%2Findex.php%3Ftyp%3DG%26id%3D188531%26okres%3D3",
+        "https://" + "appsusos" + ".uek.krakow.pl/services/tt/upcoming_ical?lang=pl&user_id=212626&key=r2Dmut3A7jAJeLkRtY6e"
+    ],
     "Kuba": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=155135&key=ev9nAaXbXSEYWM6xYp4E",
     "Wojtek": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=153671&key=TzSaxGKDmWhGp6jk8LLc",
     "Szymon": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=155120&key=XTQnJudCdCXc76M46A6g",
@@ -17,39 +20,44 @@ const zrodlaPlanow = {
 async function start() {
     const wynikKoncowy = {};
 
-    for (const [imie, link] of Object.entries(zrodlaPlanow)) {
-        try {
-            console.log(`Pobieram plan dla: ${imie}...`);
-            const res = await fetch(link, {
-                headers: {
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-                    "Accept": "text/calendar, text/plain, */*"
-                }
-            });
-            console.log(`Status odpowiedzi dla ${imie}: ${res.status}`);
+    for (const [imie, zrodlo] of Object.entries(zrodlaPlanow)) {
+        const linki = Array.isArray(zrodlo) ? zrodlo : [zrodlo];
+        const zajeciaOsoby = [];
 
-            if (res.ok) {
-                const tekst = await res.text();
-                const zajecia = parsujIcs(tekst, imie);
-                if (zajecia.length > 0) {
-                    wynikKoncowy[imie] = zajecia;
-                    console.log(`Sukces! Pobrano ${zajecia.length} zajęć dla: ${imie}`);
-                } else {
-                    console.log("Brak zajęć w odpowiedzi dla:", imie);
+        for (const link of linki) {
+            try {
+                console.log(`Pobieram plan dla: ${imie}...`);
+                const res = await fetch(link, {
+                    headers: {
+                        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+                        "Accept": "text/calendar, text/plain, */*"
+                    }
+                });
+                console.log(`Status odpowiedzi dla ${imie}: ${res.status}`);
+
+                if (res.ok) {
+                    const tekst = await res.text();
+                    parsujIcs(tekst, imie, zajeciaOsoby);
                 }
+            } catch (err) {
+                console.error(`Błąd dla ${imie}:`, err.message);
             }
-        } catch (err) {
-            console.error(`Błąd dla ${imie}:`, err.message);
+        }
+
+        if (zajeciaOsoby.length > 0) {
+            wynikKoncowy[imie] = zajeciaOsoby;
+            console.log(`Sukces! Pobrano ${zajeciaOsoby.length} zajęć dla: ${imie}`);
+        } else {
+            console.log("Brak zajęć w odpowiedzi dla:", imie);
         }
     }
 
     fs.writeFileSync("plany-z-uczelni.json", JSON.stringify(wynikKoncowy, null, 2));
 }
 
-function parsujIcs(tekst, imie = "") {
+function parsujIcs(tekst, imie = "", wynik = []) {
     const czystyTekst = tekst.replace(/\r?\n[ \t]/g, "");
     const linie = czystyTekst.split(/\r?\n/);
-    const wynik = new Array();
     let aktualne = null;
 
     for (const linia of linie) {
@@ -70,7 +78,14 @@ function parsujIcs(tekst, imie = "") {
                     aktualne.przedmiot &&
                     aktualne.przedmiot.toLowerCase().includes("introduction au droit fran");
 
-                if (!czyUkrycUNiny) {
+                const czyUkrycUSzymona = imie === "Szymon" &&
+                    aktualne.dzien === 5 &&
+                    (
+                        aktualne.kategoria === "WF" ||
+                        (aktualne.przedmiot && aktualne.przedmiot.toLowerCase().includes("wychowanie fizyczne"))
+                    );
+
+                if (!czyUkrycUNiny && !czyUkrycUSzymona) {
                     const duplikat = wynik.find(z =>
                         z.data === aktualne.data &&
                         z.start === aktualne.start &&
