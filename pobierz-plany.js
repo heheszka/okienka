@@ -1,6 +1,5 @@
 const fs = require("fs");
 
-// Tutaj dopisujesz linki .ics znajomych (klucz = dokładnie takie samo imię jak w plany.js)
 const zrodlaPlanow = {
     "Ola": [
         "https://" + "a2c" + ".uek.krakow.pl/api/calendar?url=https%3A%2F%2Fplanzajec.uek.krakow.pl%2Findex.php%3Ftyp%3DG%26id%3D188531%26okres%3D3",
@@ -13,8 +12,7 @@ const zrodlaPlanow = {
     "Natala": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=143800&key=UqUjx7ttZyDEqY2VxVXa",
     "Klara": "https://" + "apps" + ".usos.uj.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=364989&key=QyVnB3cpEwSdJNMtxFCV",
     "Nina": "https://" + "apps" + ".usos.uj.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=365350&key=rvTBdZvCAmBN8kLDyYAV",
-
-
+    "Magda": "https://" + "apps" + ".usos.uj.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=362159&key=z2QAUxfCbtWdgDJ8MmC6",
 };
 
 async function start() {
@@ -94,7 +92,7 @@ function parsujIcs(tekst, imie = "", wynik = []) {
                     );
 
                     if (duplikat) {
-                        if (aktualne.sala && !duplikat.sala.includes(aktualne.sala)) {
+                        if (aktualne.sala && !(duplikat.sala || "").includes(aktualne.sala)) {
                             duplikat.sala = duplikat.sala
                                 ? `${duplikat.sala} / ${aktualne.sala}`
                                 : aktualne.sala;
@@ -185,7 +183,8 @@ function parsujNazweIKategorie(surowa) {
     if (dopasowanieAgh) {
         const skrot = dopasowanieAgh.at(1).toUpperCase();
         const czystaNazwa = dopasowanieAgh.at(2).trim()
-            .replace(/\s*-\s*ćwiczenia$/i, "");
+            .replace(/\s*-\s*ćwiczenia$/i, "")
+            .replace(/-\d+\s+godzin\s*-\s*\d+\s+semest\w*$/i, "");
         let kat = "inne";
 
         if (skrot === "W" || skrot === "WYK") kat = "wykład";

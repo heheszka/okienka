@@ -6419,5 +6419,1565 @@
       "koniec": "18:15",
       "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
     }
+  ],
+  "Magda": [
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Osobowość",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "wykład",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Różnice indywidualne",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Różnice indywidualne",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "08:45",
+      "koniec": "10:15",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-18",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Osobowość",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "wykład",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "08:45",
+      "koniec": "10:15",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-08",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Osobowość",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "wykład",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Różnice indywidualne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "08:45",
+      "koniec": "10:15",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-15",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Osobowość",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "wykład",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Różnice indywidualne",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "08:45",
+      "koniec": "10:15",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-22",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "English for Psychology-C1+",
+      "kategoria": "lektorat",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Ingardena 3, s. 134"
+    },
+    {
+      "przedmiot": "Osobowość",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Psychologia społeczna II",
+      "kategoria": "wykład",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Różnice indywidualne",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka I",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii I",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-02-26",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-02-26",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-03-01",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-03-01",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "wykład",
+      "data": "2027-03-02",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-02",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-02",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-03-03",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-04",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-03-04",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-05",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-05",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-03-08",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-03-08",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "wykład",
+      "data": "2027-03-09",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-09",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-09",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-03-10",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-10",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-03-11",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-12",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-12",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-03-15",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-03-15",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "wykład",
+      "data": "2027-03-16",
+      "dzien": 2,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-16",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-16",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-03-17",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-17",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-18",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-03-18",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-19",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-19",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-03-22",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-03-22",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-23",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-23",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-03-24",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-24",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-03-31",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-31",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-04-01",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-02",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-02",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-04-05",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-04-05",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-06",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-06",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-04-07",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-07",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-08",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-04-08",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-09",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-09",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-04-12",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-04-12",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-13",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-13",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-04-14",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-14",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-15",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-04-15",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-16",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-16",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-04-19",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-04-19",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-20",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-20",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-04-21",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-21",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-22",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-04-22",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-23",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-23",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-04-26",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-04-26",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-27",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-27",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-04-28",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-28",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-04-29",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-30",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-30",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-04",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-04",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-05-05",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-05",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-06",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-05-06",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-07",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-07",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-05-10",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-05-10",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-11",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-11",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-05-12",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-12",
+      "dzien": 3,
+      "start": "13:15",
+      "koniec": "14:45",
+      "sala": "Instytut Psychologii, s. 1.04"
+    },
+    {
+      "przedmiot": "Emocje i motywacja",
+      "kategoria": "wykład",
+      "data": "2027-05-13",
+      "dzien": 4,
+      "start": "16:45",
+      "koniec": "18:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-14",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-14",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-05-17",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-18",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-18",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-05-19",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-05-19",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-20",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-21",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-21",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-05-24",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-25",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-25",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-05-26",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-05-26",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-05-31",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-01",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Pomiar w psychologii II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-01",
+      "dzien": 2,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-06-02",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-06-02",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-04",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-04",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-06-07",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-06-07",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-08",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "wykład",
+      "data": "2027-06-09",
+      "dzien": 3,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-10",
+      "dzien": 4,
+      "start": "13:30",
+      "koniec": "16:30"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-11",
+      "dzien": 5,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 0.03"
+    },
+    {
+      "przedmiot": "Psychologia i neuronauka poznawcza I",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-11",
+      "dzien": 5,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 0.04"
+    },
+    {
+      "przedmiot": "Metody w psychologii IV",
+      "kategoria": "wykład",
+      "data": "2027-06-14",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "wykład",
+      "data": "2027-06-14",
+      "dzien": 1,
+      "start": "15:00",
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 6.01"
+    },
+    {
+      "przedmiot": "Psychologia rozwoju człowieka II",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-15",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Instytut Psychologii, s. 1.09"
+    }
   ]
 }
