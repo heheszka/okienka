@@ -76,6 +76,62 @@ const dodatkoweZajecia = {
             kategoria: "inne",
             tydzien: "wszystkie"
         }
+    ],
+    "Nina": [
+        //Poniedziałek (1)
+        {
+            dzien: 1,
+            start: "20:30",
+            koniec: "22:00",
+            przedmiot: "Heelsy",
+            kategoria: "inne",
+            tydzien: "wszystkie"
+        },
+        // Środa (3)
+        {
+            dzien: 3,
+            start: "20:30",
+            koniec: "22:00",
+            przedmiot: "Kabaret",
+            kategoria: "inne",
+            tydzien: "wszystkie"
+        },
+        // Czwartek (4)
+        {
+            dzien: 4,
+            start: "20:30",
+            koniec: "23:00",
+            przedmiot: "Kabaret",
+            kategoria: "inne",
+            tydzien: "wszystkie"
+        },
+        // Piątek (5)
+        {
+            dzien: 5,
+            start: "20:00",
+            koniec: "21:30",
+            przedmiot: "Kabaret",
+            kategoria: "inne",
+            tydzien: "wszystkie"
+        },
+        // Sobota (6)
+        {
+            dzien: 6,
+            start: "20:00",
+            koniec: "21:30",
+            przedmiot: "Kabaret",
+            kategoria: "inne",
+            tydzien: "wszystkie"
+        },
+        // Niedziela (0)
+        {
+            dzien: 0,
+            start: "20:00",
+            koniec: "21:30",
+            przedmiot: "Kabaret",
+            kategoria: "inne",
+            tydzien: "wszystkie"
+        }
     ]
 
 };

@@ -118,7 +118,7 @@ function generujHtmlPelnegoPlanu(zajecia) {
                 html += `
                 <div class="wiersz-zajec ${klasaKoloru}">
                     <span><strong>${z.start}–${z.koniec}</strong> ${z.przedmiot} ${tag}</span>
-                    <span>${z.sala || ""}</span>
+                    <span class="sala-zajec">${z.sala || ""}</span>
                 </div>
                 `;
             });

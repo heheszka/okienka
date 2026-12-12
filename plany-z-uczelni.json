@@ -2057,33 +2057,6 @@
   ],
   "Wojtek": [
     {
-      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
-      "kategoria": "wykład",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "B-2, s. 123"
-    },
-    {
-      "przedmiot": "Algebra liniowa",
-      "kategoria": "wykład",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "H-B1B2, s. H24"
-    },
-    {
-      "przedmiot": "Algebra liniowa",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-7, s. 4.16"
-    },
-    {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
       "data": "2026-12-14",
@@ -2662,15 +2635,6 @@
   ],
   "Szymon": [
     {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "U-13, s. Hala"
-    },
-    {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
       "data": "2026-12-14",
@@ -3213,33 +3177,6 @@
   ],
   "Lena": [
     {
-      "przedmiot": "Statystyka matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "D-10, s. 108"
-    },
-    {
-      "przedmiot": "Matematyka 3",
-      "kategoria": "wykład",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-10, s. 104"
-    },
-    {
-      "przedmiot": "Wstęp do fizyki kwantowej",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "11:30",
-      "koniec": "13:45",
-      "sala": "D-10, s. 319"
-    },
-    {
       "przedmiot": "Wychowanie fizyczne 3",
       "kategoria": "WF",
       "data": "2026-12-14",
@@ -3673,15 +3610,6 @@
     }
   ],
   "Natala": [
-    {
-      "przedmiot": "Współczesne technologie sztucznej inteligencji 1",
-      "kategoria": "laboratorium",
-      "data": "2026-12-11",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "C-7, s. 4.15"
-    },
     {
       "przedmiot": "Probabilistyka",
       "kategoria": "ćwiczenia",
@@ -4853,6 +4781,1138 @@
       "start": "16:45",
       "koniec": "18:15",
       "sala": "Online"
+    }
+  ],
+  "Nina": [
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "12:00",
+      "sala": "Collegium Wróblewskiego, s. 218 / Collegium Wróblewskiego, s. 219"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2026-12-14",
+      "dzien": 1,
+      "start": "18:30",
+      "koniec": "20:00",
+      "sala": "Pałac Larischa, s. 203"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2026-12-15",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "12:30",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 223"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2026-12-16",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2026-12-17",
+      "dzien": 4,
+      "start": "18:30",
+      "koniec": "20:00"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "12:00",
+      "sala": "Collegium Wróblewskiego, s. 218 / Collegium Wróblewskiego, s. 219"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2026-12-21",
+      "dzien": 1,
+      "start": "18:30",
+      "koniec": "20:00",
+      "sala": "Pałac Larischa, s. 203"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2026-12-22",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2027-01-07",
+      "dzien": 4,
+      "start": "18:30",
+      "koniec": "20:00"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "12:00",
+      "sala": "Collegium Wróblewskiego, s. 218 / Collegium Wróblewskiego, s. 219"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2027-01-11",
+      "dzien": 1,
+      "start": "18:30",
+      "koniec": "20:00",
+      "sala": "Pałac Larischa, s. 203"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-01-12",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "12:30",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 223"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-01-13",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2027-01-14",
+      "dzien": 4,
+      "start": "18:30",
+      "koniec": "20:00"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "egzamin",
+      "data": "2027-01-15",
+      "dzien": 5,
+      "start": "09:00",
+      "koniec": "10:30",
+      "sala": "Collegium Wróblewskiego, s. 223"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "12:00",
+      "sala": "Collegium Wróblewskiego, s. 218 / Collegium Wróblewskiego, s. 219"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "18:30",
+      "koniec": "20:00",
+      "sala": "Pałac Larischa, s. 203"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-01-19",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "12:30",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 223"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-01-20",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2027-01-21",
+      "dzien": 4,
+      "start": "18:30",
+      "koniec": "20:00"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "12:00",
+      "sala": "Collegium Wróblewskiego, s. 218 / Collegium Wróblewskiego, s. 219"
+    },
+    {
+      "przedmiot": "Français juridique (Prawniczy język francuski)",
+      "kategoria": "lektorat",
+      "data": "2027-01-25",
+      "dzien": 1,
+      "start": "18:30",
+      "koniec": "20:00",
+      "sala": "Pałac Larischa, s. 203"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-01-26",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "12:30",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 223"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-01-27",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
+      "kategoria": "egzamin",
+      "data": "2027-02-01",
+      "dzien": 1,
+      "start": "17:00",
+      "koniec": "19:00",
+      "sala": "Krupnicza 33a, s. Aula A"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-02",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-02",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-03-03",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-03",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-03",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-09",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-09",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-03-10",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-10",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-10",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-16",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-16",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-03-17",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-17",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-17",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-23",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-23",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-03-24",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-24",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-24",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-03-31",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-03-31",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-03-31",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-06",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-06",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-04-07",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-07",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-07",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-13",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-13",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-04-14",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-14",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-14",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-20",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-20",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-04-21",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-21",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-21",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-27",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-27",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-04-28",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-04-28",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-04-28",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-04",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-04",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-05-05",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-05",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-05",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-11",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-11",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-05-12",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-12",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-12",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-18",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-18",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-05-19",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-19",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-19",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-25",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-25",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-05-26",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-05-26",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-05-26",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-01",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-06-01",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-06-02",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-02",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-06-02",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-08",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-06-08",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "wykład",
+      "data": "2027-06-09",
+      "dzien": 3,
+      "start": "08:00",
+      "koniec": "09:30",
+      "sala": "Pałac Larischa, s. S. Audytoryjna"
+    },
+    {
+      "przedmiot": "Prawo administracyjne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-09",
+      "dzien": 3,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "Collegium Wróblewskiego, s. 302"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-06-09",
+      "dzien": 3,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "ćwiczenia",
+      "data": "2027-06-15",
+      "dzien": 2,
+      "start": "11:15",
+      "koniec": "14:45",
+      "sala": "Collegium Wróblewskiego, s. 316"
+    },
+    {
+      "przedmiot": "Prawo cywilne",
+      "kategoria": "wykład",
+      "data": "2027-06-15",
+      "dzien": 2,
+      "start": "16:00",
+      "koniec": "18:15",
+      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
     }
   ]
 }

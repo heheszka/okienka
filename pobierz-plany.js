@@ -8,7 +8,9 @@ const zrodlaPlanow = {
     "Szymon": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=155120&key=XTQnJudCdCXc76M46A6g",
     "Lena": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=142992&key=QCLq4X4SE9pHTpCtypYq",
     "Natala": "https://" + "apps" + ".usos.agh.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=143800&key=UqUjx7ttZyDEqY2VxVXa",
-    "Klara": "https://" + "apps" + ".usos.uj.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=364989&key=QyVnB3cpEwSdJNMtxFCV"
+    "Klara": "https://" + "apps" + ".usos.uj.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=364989&key=QyVnB3cpEwSdJNMtxFCV",
+    "Nina": "https://" + "apps" + ".usos.uj.edu.pl/services/tt/upcoming_ical?lang=pl&user_id=365350&key=rvTBdZvCAmBN8kLDyYAV",
+
 
 };
 
@@ -64,7 +66,28 @@ function parsujIcs(tekst, imie = "") {
                     aktualne.przedmiot = "Niemiecki";
                 }
 
-                wynik.push(aktualne);
+                const czyUkrycUNiny = imie === "Nina" &&
+                    aktualne.przedmiot &&
+                    aktualne.przedmiot.toLowerCase().includes("introduction au droit fran");
+
+                if (!czyUkrycUNiny) {
+                    const duplikat = wynik.find(z =>
+                        z.data === aktualne.data &&
+                        z.start === aktualne.start &&
+                        z.koniec === aktualne.koniec &&
+                        z.przedmiot === aktualne.przedmiot
+                    );
+
+                    if (duplikat) {
+                        if (aktualne.sala && !duplikat.sala.includes(aktualne.sala)) {
+                            duplikat.sala = duplikat.sala
+                                ? `${duplikat.sala} / ${aktualne.sala}`
+                                : aktualne.sala;
+                        }
+                    } else {
+                        wynik.push(aktualne);
+                    }
+                }
             }
             aktualne = null;
         } else if (aktualne) {
@@ -134,11 +157,20 @@ function wyciagnijDateICzas(linia) {
 function parsujNazweIKategorie(surowa) {
     const n = surowa.toLowerCase();
 
-    // 1. Obsługa prefiksów z USOS AGH (np. "W - Algebra", "CWA - Analiza", "CWL - Informatyka", "WF - ...")
+    //nina francais juridique = lektorat
+    if (n.includes("français juridique") || n.includes("francais juridique")) {
+        const czysta = surowa
+            .replace(/^[A-ZŁŚĆŻŹŃ]{1,5}\s*-\s*/, "")
+            .replace(/\s*\([^)]*\d+\/\d+\)\s*$/, "")
+            .trim();
+        return { przedmiot: czysta, kategoria: "lektorat" };
+    }
+
     const dopasowanieAgh = surowa.match(/^([A-ZŁŚĆŻŹŃ]{1,5})\s*-\s*(.+)$/);
     if (dopasowanieAgh) {
         const skrot = dopasowanieAgh.at(1).toUpperCase();
-        const czystaNazwa = dopasowanieAgh.at(2).trim();
+        const czystaNazwa = dopasowanieAgh.at(2).trim()
+            .replace(/\s*-\s*ćwiczenia$/i, "");
         let kat = "inne";
 
         if (skrot === "W" || skrot === "WYK") kat = "wykład";
@@ -161,9 +193,12 @@ function parsujNazweIKategorie(surowa) {
     else if (n.includes("(lab")) katUek = "laboratorium";
     else if (n.includes("(konw")) katUek = "konwersatorium";
     else if (n.includes("(lek")) katUek = "lektorat";
-    else if (n.includes("(egz")) katUek = "egzamin";
+    else if (n.includes("(egz") || n.includes("- egzamin")) katUek = "egzamin";
 
-    const czystaUek = surowa.replace(/\s*\([^)]*\d+\/\d+\)\s*$/, "").trim();
+    const czystaUek = surowa
+        .replace(/\s*\([^)]*\d+\/\d+\)\s*$/, "")
+        .replace(/\s*-\s*egzamin$/i, "")
+        .trim();
     return { przedmiot: czystaUek, kategoria: katUek };
 }
 

@@ -208,23 +208,26 @@ button.aktywny {
     margin-bottom: 4px;
 }
 
-.wiersz-zajec {
-    display: flex;
-    justify-content: space-between;
-    padding: 3px 0;
-    color: #334155;
-}
-
 /* kolorki zajec */
 .wiersz-zajec {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
     padding: 5px 8px;
     margin-bottom: 4px;
     border-radius: 6px;
     border-left: 4px solid #94a3b8;
     color: #334155;
+}
+
+.sala-zajec {
+    font-size: 0.70rem;
+    line-height: 1.25;
+    color: #64748b;
+    text-align: right;
+    max-width: 38%;
+    flex-shrink: 0;
 }
 
 .tag-kategoria {
