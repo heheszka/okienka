@@ -5548,15 +5548,6 @@
       "koniec": "20:00"
     },
     {
-      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
-      "kategoria": "egzamin",
-      "data": "2027-01-15",
-      "dzien": 5,
-      "start": "09:00",
-      "koniec": "10:30",
-      "sala": "Collegium Wróblewskiego, s. 223"
-    },
-    {
       "przedmiot": "Prawo ustrojowe Unii Europejskiej",
       "kategoria": "wykład",
       "data": "2027-01-18",
@@ -5736,12 +5727,21 @@
       "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
     },
     {
+      "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
+      "kategoria": "egzamin",
+      "data": "2027-01-30",
+      "dzien": 6,
+      "start": "13:30",
+      "koniec": "15:00",
+      "sala": "Collegium Wróblewskiego, s. 219"
+    },
+    {
       "przedmiot": "Prawo ustrojowe Unii Europejskiej",
       "kategoria": "egzamin",
-      "data": "2027-02-01",
+      "data": "2027-02-08",
       "dzien": 1,
-      "start": "17:00",
-      "koniec": "19:00",
+      "start": "09:00",
+      "koniec": "11:00",
       "sala": "Krupnicza 33a, s. Aula A"
     },
     {
