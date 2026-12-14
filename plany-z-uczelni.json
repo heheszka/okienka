@@ -627,8 +627,8 @@
       "start": "08:00",
       "koniec": "09:30",
       "przedmiot": "Podstawy prawa",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-13",
@@ -636,8 +636,8 @@
       "start": "09:45",
       "koniec": "11:15",
       "przedmiot": "Finanse",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-13",
@@ -645,8 +645,8 @@
       "start": "11:30",
       "koniec": "13:00",
       "przedmiot": "Podstawy ekonomii środowiska",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-16",
@@ -2787,6 +2787,15 @@
       "sala": "B-7, s. 2.1"
     },
     {
+      "przedmiot": "Eksploracja danych",
+      "kategoria": "laboratorium",
+      "data": "2027-01-04",
+      "dzien": 1,
+      "start": "11:30",
+      "koniec": "13:00",
+      "sala": "C-3, s. 201a"
+    },
+    {
       "przedmiot": "Fizyka 1",
       "kategoria": "wykład",
       "data": "2027-01-04",
@@ -2893,15 +2902,6 @@
       "start": "08:00",
       "koniec": "09:30",
       "sala": "B-7, s. 2.1"
-    },
-    {
-      "przedmiot": "Eksploracja danych",
-      "kategoria": "laboratorium",
-      "data": "2027-01-11",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-3, s. 201a"
     },
     {
       "przedmiot": "Fizyka 1",
@@ -3030,6 +3030,15 @@
       "sala": "B-7, s. 2.1"
     },
     {
+      "przedmiot": "Eksploracja danych",
+      "kategoria": "laboratorium",
+      "data": "2027-01-18",
+      "dzien": 1,
+      "start": "09:45",
+      "koniec": "11:15",
+      "sala": "C-3, s. 201a"
+    },
+    {
       "przedmiot": "Fizyka 1",
       "kategoria": "wykład",
       "data": "2027-01-18",
@@ -3118,15 +3127,6 @@
       "start": "15:00",
       "koniec": "16:30",
       "sala": "B-1, s. 121"
-    },
-    {
-      "przedmiot": "Eksploracja danych",
-      "kategoria": "laboratorium",
-      "data": "2027-01-25",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-3, s. 201a"
     },
     {
       "przedmiot": "Fizyka 1",
