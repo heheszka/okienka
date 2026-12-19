@@ -2481,33 +2481,6 @@
   ],
   "Wojtek": [
     {
-      "przedmiot": "Projektowanie konstrukcji z rysunkiem technicznym",
-      "kategoria": "wykład",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "B-2, s. 123"
-    },
-    {
-      "przedmiot": "Algebra liniowa",
-      "kategoria": "wykład",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "H-B1B2, s. H24"
-    },
-    {
-      "przedmiot": "Algebra liniowa",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-7, s. 4.16"
-    },
-    {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
       "data": "2026-12-21",
@@ -3349,33 +3322,6 @@
   ],
   "Lena": [
     {
-      "przedmiot": "Statystyka matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "D-10, s. 108"
-    },
-    {
-      "przedmiot": "Matematyka 3",
-      "kategoria": "wykład",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "P-A-3/A-4, s. 103"
-    },
-    {
-      "przedmiot": "Wstęp do fizyki kwantowej",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "11:30",
-      "koniec": "13:45",
-      "sala": "D-10, s. 319"
-    },
-    {
       "przedmiot": "Wychowanie fizyczne 3",
       "kategoria": "WF",
       "data": "2026-12-21",
@@ -3719,15 +3665,6 @@
     }
   ],
   "Natala": [
-    {
-      "przedmiot": "Współczesne technologie sztucznej inteligencji 1",
-      "kategoria": "laboratorium",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "C-7, s. 4.15"
-    },
     {
       "przedmiot": "Probabilistyka",
       "kategoria": "ćwiczenia",
@@ -5720,15 +5657,6 @@
     }
   ],
   "Magda": [
-    {
-      "przedmiot": "Psychologia społeczna II",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-18",
-      "dzien": 5,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "Instytut Psychologii, s. 0.04"
-    },
     {
       "przedmiot": "English for Psychology-C1+",
       "kategoria": "lektorat",
