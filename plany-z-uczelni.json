@@ -2029,33 +2029,6 @@
   ],
   "Kuba": [
     {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 1.09"
-    },
-    {
-      "przedmiot": "Podstawy informatyki",
-      "kategoria": "laboratorium",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "15:00",
-      "koniec": "16:30",
-      "sala": "D-6, s. 302"
-    },
-    {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
       "data": "2026-12-22",
@@ -2483,33 +2456,6 @@
     {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "B-7, s. 2.1"
-    },
-    {
-      "przedmiot": "Fizyka 1",
-      "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "16:45",
-      "koniec": "17:30",
-      "sala": "D-10, s. 105"
-    },
-    {
-      "przedmiot": "Fizyka 1",
-      "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "17:45",
-      "koniec": "18:30",
-      "sala": "D-10, s. 105"
-    },
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
       "data": "2026-12-22",
       "dzien": 2,
       "start": "13:15",
@@ -2926,51 +2872,6 @@
     {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "D-6, s. 201"
-    },
-    {
-      "przedmiot": "Podstawy informatyki",
-      "kategoria": "laboratorium",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "D-6, s. 302"
-    },
-    {
-      "przedmiot": "Algebra",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 1.09"
-    },
-    {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "laboratorium",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "15:00",
-      "koniec": "15:45",
-      "sala": "B-9, s. 111"
-    },
-    {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "laboratorium",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "15:45",
-      "koniec": "16:30",
-      "sala": "B-9, s. 111"
-    },
-    {
-      "przedmiot": "Wprowadzenie do sieci Internet",
-      "kategoria": "wykład",
       "data": "2027-01-04",
       "dzien": 1,
       "start": "09:45",
@@ -3322,33 +3223,6 @@
   ],
   "Lena": [
     {
-      "przedmiot": "Wychowanie fizyczne 3",
-      "kategoria": "WF",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "11:00",
-      "koniec": "12:30",
-      "sala": "U-13, s. Hala"
-    },
-    {
-      "przedmiot": "Laboratorium fizyczne 2",
-      "kategoria": "laboratorium",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "15:30",
-      "sala": "D-10, s. 303"
-    },
-    {
-      "przedmiot": "Statystyka matematyczna",
-      "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "18:30",
-      "koniec": "20:00",
-      "sala": "D-10, s. 104"
-    },
-    {
       "przedmiot": "Matematyka 3",
       "kategoria": "ćwiczenia",
       "data": "2026-12-22",
@@ -3665,33 +3539,6 @@
     }
   ],
   "Natala": [
-    {
-      "przedmiot": "Probabilistyka",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "C-7, s. 3.16"
-    },
-    {
-      "przedmiot": "Probabilistyka",
-      "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 4.11"
-    },
-    {
-      "przedmiot": "Interfejs użytkownika w projektowaniu stron internetowych",
-      "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "16:45",
-      "koniec": "18:15",
-      "sala": "C-7, s. 1.13"
-    },
     {
       "przedmiot": "Język francuski 2/3",
       "kategoria": "lektorat",
@@ -4217,33 +4064,6 @@
   ],
   "Klara": [
     {
-      "przedmiot": "Technologie informacyjne",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "WZiKS, s. 0.318"
-    },
-    {
-      "przedmiot": "Matematyka zaawansowana",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "WZiKS, s. 0.104"
-    },
-    {
-      "przedmiot": "Niemiecki",
-      "kategoria": "lektorat",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "16:45",
-      "koniec": "18:15",
-      "sala": "Online"
-    },
-    {
       "przedmiot": "Socjologia organizacji - wprowadzenie",
       "kategoria": "konwersatorium",
       "data": "2026-12-22",
@@ -4623,24 +4443,6 @@
     }
   ],
   "Nina": [
-    {
-      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
-      "kategoria": "wykład",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "09:45",
-      "koniec": "12:00",
-      "sala": "Collegium Wróblewskiego, s. 218 / Collegium Wróblewskiego, s. 219"
-    },
-    {
-      "przedmiot": "Français juridique (Prawniczy język francuski)",
-      "kategoria": "lektorat",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "18:30",
-      "koniec": "20:00",
-      "sala": "Pałac Larischa, s. 203"
-    },
     {
       "przedmiot": "Prawo ustrojowe Unii Europejskiej",
       "kategoria": "ćwiczenia",
@@ -5657,24 +5459,6 @@
     }
   ],
   "Magda": [
-    {
-      "przedmiot": "English for Psychology-C1+",
-      "kategoria": "lektorat",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "Ingardena 3, s. 134"
-    },
-    {
-      "przedmiot": "Osobowość",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-21",
-      "dzien": 1,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "Instytut Psychologii, s. 0.04"
-    },
     {
       "przedmiot": "Psychologia społeczna II",
       "kategoria": "wykład",
