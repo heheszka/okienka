@@ -2029,24 +2029,6 @@
   ],
   "Kuba": [
     {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "08:00",
-      "koniec": "10:15",
-      "sala": "B-9, s. 011"
-    },
-    {
-      "przedmiot": "Wychowanie fizyczne 1",
-      "kategoria": "WF",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "12:30",
-      "koniec": "14:00",
-      "sala": "U-13, s. Hala"
-    },
-    {
       "przedmiot": "Wprowadzenie do sieci Internet",
       "kategoria": "wykład",
       "data": "2027-01-04",
@@ -2453,24 +2435,6 @@
     }
   ],
   "Wojtek": [
-    {
-      "przedmiot": "Analiza matematyczna",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "B-4, s. 313"
-    },
-    {
-      "przedmiot": "Wstęp do informatyki",
-      "kategoria": "wykład",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "18:30",
-      "koniec": "20:00",
-      "sala": "B-1, s. on-line"
-    },
     {
       "przedmiot": "Analiza matematyczna",
       "kategoria": "ćwiczenia",
@@ -3223,24 +3187,6 @@
   ],
   "Lena": [
     {
-      "przedmiot": "Matematyka 3",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "08:00",
-      "koniec": "10:15",
-      "sala": "D-10, s. 319"
-    },
-    {
-      "przedmiot": "Wstęp do fizyki kwantowej",
-      "kategoria": "wykład",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "D-10, s. 105"
-    },
-    {
       "przedmiot": "Wychowanie fizyczne 3",
       "kategoria": "WF",
       "data": "2027-01-04",
@@ -3539,42 +3485,6 @@
     }
   ],
   "Natala": [
-    {
-      "przedmiot": "Język francuski 2/3",
-      "kategoria": "lektorat",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "07:00",
-      "koniec": "09:15",
-      "sala": "D-11, s. 307"
-    },
-    {
-      "przedmiot": "Środowisko R w badaniach socjologicznych",
-      "kategoria": "laboratorium",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "C-7, s. 4.13"
-    },
-    {
-      "przedmiot": "Smart community, smart city",
-      "kategoria": "ćwiczenia projektowe",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "C-7, s. 0.14"
-    },
-    {
-      "przedmiot": "Studia nad przyszłościami",
-      "kategoria": "konwersatorium",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "15:45",
-      "koniec": "17:15",
-      "sala": "C-7, s. C7-wirtualna"
-    },
     {
       "przedmiot": "Probabilistyka",
       "kategoria": "ćwiczenia",
@@ -4064,33 +3974,6 @@
   ],
   "Klara": [
     {
-      "przedmiot": "Socjologia organizacji - wprowadzenie",
-      "kategoria": "konwersatorium",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "08:00",
-      "koniec": "09:30",
-      "sala": "WZiKS, s. 0.104"
-    },
-    {
-      "przedmiot": "Mikroekonomia",
-      "kategoria": "wykład",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "WZiKS, s. 0.105"
-    },
-    {
-      "przedmiot": "Mikroekonomia",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "11:30",
-      "koniec": "13:00",
-      "sala": "WZiKS, s. 1.119"
-    },
-    {
       "przedmiot": "Historia gospodarcza",
       "kategoria": "wykład",
       "data": "2027-01-07",
@@ -4443,33 +4326,6 @@
     }
   ],
   "Nina": [
-    {
-      "przedmiot": "Prawo ustrojowe Unii Europejskiej",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "09:45",
-      "koniec": "11:15",
-      "sala": "Collegium Wróblewskiego, s. 302"
-    },
-    {
-      "przedmiot": "Prawo cywilne",
-      "kategoria": "ćwiczenia",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "11:15",
-      "koniec": "14:45",
-      "sala": "Collegium Wróblewskiego, s. 316"
-    },
-    {
-      "przedmiot": "Prawo cywilne",
-      "kategoria": "wykład",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "16:00",
-      "koniec": "18:15",
-      "sala": "Krupnicza 33a, s. Aula A / Krupnicza 33a, s. Aula B"
-    },
     {
       "przedmiot": "Prawo ochrony środowiska w Polsce i w Unii Europejskiej",
       "kategoria": "ćwiczenia",
@@ -5460,15 +5316,6 @@
   ],
   "Magda": [
     {
-      "przedmiot": "Psychologia społeczna II",
-      "kategoria": "wykład",
-      "data": "2026-12-22",
-      "dzien": 2,
-      "start": "13:15",
-      "koniec": "14:45",
-      "sala": "Instytut Psychologii, s. 6.01"
-    },
-    {
       "przedmiot": "English for Psychology-C1+",
       "kategoria": "lektorat",
       "data": "2027-01-07",
@@ -5816,7 +5663,8 @@
       "data": "2027-03-04",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Emocje i motywacja",
@@ -6004,7 +5852,8 @@
       "data": "2027-03-18",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Emocje i motywacja",
@@ -6192,7 +6041,8 @@
       "data": "2027-04-08",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Emocje i motywacja",
@@ -6281,7 +6131,8 @@
       "data": "2027-04-15",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Emocje i motywacja",
@@ -6370,7 +6221,8 @@
       "data": "2027-04-22",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Emocje i motywacja",
@@ -6522,7 +6374,8 @@
       "data": "2027-05-06",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Emocje i motywacja",
@@ -6683,7 +6536,8 @@
       "data": "2027-05-20",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Metody w psychologii IV",
@@ -6853,7 +6707,8 @@
       "data": "2027-06-10",
       "dzien": 4,
       "start": "13:30",
-      "koniec": "16:30"
+      "koniec": "16:30",
+      "sala": "Instytut Psychologii, s. 4.09"
     },
     {
       "przedmiot": "Metody w psychologii IV",
