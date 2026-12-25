@@ -771,8 +771,8 @@
       "start": "15:00",
       "koniec": "16:30",
       "przedmiot": "Matematyka",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-24",
@@ -780,8 +780,8 @@
       "start": "16:45",
       "koniec": "18:15",
       "przedmiot": "Rachunkowość",
-      "kategoria": "wykład zdalny",
-      "sala": "Online"
+      "kategoria": "wykład",
+      "sala": ""
     },
     {
       "data": "2026-11-24",
